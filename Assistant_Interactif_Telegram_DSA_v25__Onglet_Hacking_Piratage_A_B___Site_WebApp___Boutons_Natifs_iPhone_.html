@@ -1,0 +1,2852 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DSA Assistant">
+<meta name="theme-color" content="#0b1120">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAIdklEQVR42u3dTW9UVRzH8XMnXZhoMUKLS8HIg1LKg25UniqibI17UVwooPgKWPEKLLoQKAp741ZFQ1ypgAo1oSMsfAEEEnfsxkU7tAy37dyHc/4P5/tLmpAmwMy9n/nN/5x5uMWTz2zoBUKcpMMhIIAmBNCEAJoQQJN8MxJCwVEgNDQhgCYk+sjBxEFoaEJYFBJCQxMCaAJoQlzM0EzQhEUhIYwchKRoaAqa0NCEAJoQQBNSbYZmiCY0NCFqG5q0kR2fzTb+N25+PsmBbJjiqXUv8EUzAnhBDugsAAO8KeixTYAeBHzyppnbenN6BycM0HEg37l0uPbf3fTe98AGtAziJnBTQM8ZdzGaKejJCpBTAm4T+GyGsLMDPSxkTYib4s4JdjE6trmXB+QbLhA3wT07vRPQQAY2oI1g9gS5KmyvqF2Czhly7rCL0XFfoCc/vQHkirBnz+z0BHpLzw/mv4BcE/bsmV2A1g4ZzHXaehegaWXaGtAZYT518crDP58+MgVqQNvE3Ic8feH+w9+dPLpWHWxPqE2CLsOsBfLSNl4KeTB92Jpwl8G2hroYHd/as4X5T3WYh0VsAXc56t2AzgFz2UjRNBpGEsuoizXrbYDe/okOzE3b2Eprl6H++4vdgPaAORVibbgtolYPWhJzjJHC2khiDXWxZv2LPb2Y/0iOOVYbP7h7Lzwxvs5ka5ejfhnQmjHHauMHd+899rs2YadqbSuozYCOgTlmGw8bS609iBrQCto55gKvCuRUrd0mbgstrQ50LMwpR4qm0TySaEddrFn/Uk8P5uutYtbaxtZbuxz1K0pAP6sI9InrjTFbR2wF92Pz9JeAXhFzVdAx94wlIceGXXckKW1pBahVgG6CORfIGmFrRK3yG/yrjhptb7n1fzQnxu2sehw1fiqoM3+NFbmfsnaWBGIxmm77/PmU86SuoVM+6q20seb7o62lO5L9vP3ENdrY4X3cfuKamClVDR3z0e6tjTXdb00tLQZ6IlE754hYw7GYEHr27Yg9NxhYMZOGLS3gSmSXY+L4NQRkkPnznOEuB+3suKVzmaEJcQF64vhV2jmjlh483zQ0IdVAp1wMXuWIZ7k4vJrHopBxg8UhIwchK2Sk7EUOQlpPImfJGnri2O+MGw3zzlf/mh07Bs+/g0UhaQOzJdTlNR15UQhne81sFXV2bx8lPscPd7sc2479xvwcAa521IPnedCB6UUhidPCNLXIopDEHClsoc7sQ7KkOtDvPtrIQVsIL6yAOX1BW56ht338K0ojxWIzx/aQfORghyOvBV7q880MzajhbIZmiAazo0GahgazqwAazIAm6QNmQIs3aqp/iywBXRRFiPnjDXMbEHMfNWJ6o6FrAGyCmrmZkaNRml6LZDmAdVBrwBzj2iyAdjIzx3xHHM2cKejTR6YeueZe6kVbjMWdFOaTR9dGuUZ4YtD+3wtd9Wm2KtI2m1zz+NXisjDwfuiEabMhGTUYOaKMHVXbqSqsMriaMK92/z2MGyKgy64+6qWplwKmmWXOd/RrrNw6u8f04rAOamuYU7bzrbN7Yl9jJZ/UXRTFBJcCs/e958S7HD5e/maxpn+Hw90uR6yxIxZqDQ8SL4tBV7scFp9+U2HOadxIBvrW2b1mdzpiQMxlfBk8z4MOooD29u2jMfak2wSZErO2vedE3z7KF+qmgsnCMpMrybLzQdqboRMV9Ny5fcnm6BRjR1XUqfFLjxuD53fu3L5UF68nsVD3fy/R5A/u3svyXIx4vWOnj0yFUxevhOkL91dssbZO/Gqoc2pn2ZEj4ZVkV3takoi3fVoN96f8vDq8kuzcuf0gyPB+pDzvrmfo2C+FW4zncUME9OCjVcurhtZbusrtf3r/twl3N/b7Bq25pa2iHvZ299v5v1/e9dzQKReFMotDz6irYva6GFxcFAp4njt/gKZ2hrl0vDx/ILktNSNHilnaE2ptmLWshcRAS7S0l4WihWcQqfPbkZigl3v/nbaW1oinyu2RbGcpU6IjR1foUZzD/rTkfnNX8Nm3I/dYkn053OI8rXERqGFnQ9X7obvn5V61soRa+46GhvMpuijUsmK2gForZo2fDVUBuuxRDWp7mKXbeR609Ai98NOdkT0YVVHHhl3l/9DwhqPuzJQKR52gRbSC90tr2dLTuDWneSGo9kOy3Zk3TMxpsdo6RfNHGTVKzhuLQiWo6+5RN4VY5++rmJsVYVa7yyF9kFKjtoBZ43kyA1rDFlET1MMCrTti6Jmbg0bQmhaFiz/dmYNmUQ/TunXbXAvm+fOjz02x7rlXe5ofcVs//Pmx3925dDjpbTh18UoIIaz4lQgrZelXJTSB3H+Q6cCsM+pBa0Hdh90EtaVWtog5hBCKsQ36QYcQwpajelA3aWsLrbwc5n8uHFTvxAxoTaibtrX2XQyrmBdAv2YG9Dzqn1ShbrutJVt5ecxvmvFhDrQ21G22tfTesnXMZkEvh9pqW2tsZYuYTYPWiLpOW2tsZauYzYPWjHq1tpZuZY+YXYBeCbXWttbaytYxL4B+3TzoRdiXVbe17lY+5MJAMbbRD+gQQtjywWW1ba22lb8+5Ob8uwO9Gmpp2Joge8PsFjSw84OcBehhUHuDPcxbbL1iXgC9xzXoRdg/uoY9HOS33J/nbEBXgW0F97AfeMgB8kPQ45mB7mfzkLC14a7yqZ3bGUHOHnQd2BLA63zsLEfIgG4Jd1vQm35eMmfEj4J+fi+gB2G//4OZ23r7m7c5YYC2CxzAgDYNHMCANoscvIAm5JGMlF+PihCb6XAICKAJATQhKWZoRmhCQxOitaGpaOIJNJwJIwchgCYE0ISwKCQ0NCFOGpqCJjQ0IYAmhEUhITQ0ATQhgCYE0IREXBQWBYtC4if/A99JRb5NjBOfAAAAAElFTkSuQmCC">
+<link rel="icon" type="image/png" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAIdklEQVR42u3dTW9UVRzH8XMnXZhoMUKLS8HIg1LKg25UniqibI17UVwooPgKWPEKLLoQKAp741ZFQ1ypgAo1oSMsfAEEEnfsxkU7tAy37dyHc/4P5/tLmpAmwMy9n/nN/5x5uMWTz2zoBUKcpMMhIIAmBNCEAJoQQJN8MxJCwVEgNDQhgCYk+sjBxEFoaEJYFBJCQxMCaAJoQlzM0EzQhEUhIYwchKRoaAqa0NCEAJoQQBNSbYZmiCY0NCFqG5q0kR2fzTb+N25+PsmBbJjiqXUv8EUzAnhBDugsAAO8KeixTYAeBHzyppnbenN6BycM0HEg37l0uPbf3fTe98AGtAziJnBTQM8ZdzGaKejJCpBTAm4T+GyGsLMDPSxkTYib4s4JdjE6trmXB+QbLhA3wT07vRPQQAY2oI1g9gS5KmyvqF2Czhly7rCL0XFfoCc/vQHkirBnz+z0BHpLzw/mv4BcE/bsmV2A1g4ZzHXaehegaWXaGtAZYT518crDP58+MgVqQNvE3Ic8feH+w9+dPLpWHWxPqE2CLsOsBfLSNl4KeTB92Jpwl8G2hroYHd/as4X5T3WYh0VsAXc56t2AzgFz2UjRNBpGEsuoizXrbYDe/okOzE3b2Eprl6H++4vdgPaAORVibbgtolYPWhJzjJHC2khiDXWxZv2LPb2Y/0iOOVYbP7h7Lzwxvs5ka5ejfhnQmjHHauMHd+899rs2YadqbSuozYCOgTlmGw8bS609iBrQCto55gKvCuRUrd0mbgstrQ50LMwpR4qm0TySaEddrFn/Uk8P5uutYtbaxtZbuxz1K0pAP6sI9InrjTFbR2wF92Pz9JeAXhFzVdAx94wlIceGXXckKW1pBahVgG6CORfIGmFrRK3yG/yrjhptb7n1fzQnxu2sehw1fiqoM3+NFbmfsnaWBGIxmm77/PmU86SuoVM+6q20seb7o62lO5L9vP3ENdrY4X3cfuKamClVDR3z0e6tjTXdb00tLQZ6IlE754hYw7GYEHr27Yg9NxhYMZOGLS3gSmSXY+L4NQRkkPnznOEuB+3suKVzmaEJcQF64vhV2jmjlh483zQ0IdVAp1wMXuWIZ7k4vJrHopBxg8UhIwchK2Sk7EUOQlpPImfJGnri2O+MGw3zzlf/mh07Bs+/g0UhaQOzJdTlNR15UQhne81sFXV2bx8lPscPd7sc2479xvwcAa521IPnedCB6UUhidPCNLXIopDEHClsoc7sQ7KkOtDvPtrIQVsIL6yAOX1BW56ht338K0ojxWIzx/aQfORghyOvBV7q880MzajhbIZmiAazo0GahgazqwAazIAm6QNmQIs3aqp/iywBXRRFiPnjDXMbEHMfNWJ6o6FrAGyCmrmZkaNRml6LZDmAdVBrwBzj2iyAdjIzx3xHHM2cKejTR6YeueZe6kVbjMWdFOaTR9dGuUZ4YtD+3wtd9Wm2KtI2m1zz+NXisjDwfuiEabMhGTUYOaKMHVXbqSqsMriaMK92/z2MGyKgy64+6qWplwKmmWXOd/RrrNw6u8f04rAOamuYU7bzrbN7Yl9jJZ/UXRTFBJcCs/e958S7HD5e/maxpn+Hw90uR6yxIxZqDQ8SL4tBV7scFp9+U2HOadxIBvrW2b1mdzpiQMxlfBk8z4MOooD29u2jMfak2wSZErO2vedE3z7KF+qmgsnCMpMrybLzQdqboRMV9Ny5fcnm6BRjR1XUqfFLjxuD53fu3L5UF68nsVD3fy/R5A/u3svyXIx4vWOnj0yFUxevhOkL91dssbZO/Gqoc2pn2ZEj4ZVkV3takoi3fVoN96f8vDq8kuzcuf0gyPB+pDzvrmfo2C+FW4zncUME9OCjVcurhtZbusrtf3r/twl3N/b7Bq25pa2iHvZ299v5v1/e9dzQKReFMotDz6irYva6GFxcFAp4njt/gKZ2hrl0vDx/ILktNSNHilnaE2ptmLWshcRAS7S0l4WihWcQqfPbkZigl3v/nbaW1oinyu2RbGcpU6IjR1foUZzD/rTkfnNX8Nm3I/dYkn053OI8rXERqGFnQ9X7obvn5V61soRa+46GhvMpuijUsmK2gForZo2fDVUBuuxRDWp7mKXbeR609Ai98NOdkT0YVVHHhl3l/9DwhqPuzJQKR52gRbSC90tr2dLTuDWneSGo9kOy3Zk3TMxpsdo6RfNHGTVKzhuLQiWo6+5RN4VY5++rmJsVYVa7yyF9kFKjtoBZ43kyA1rDFlET1MMCrTti6Jmbg0bQmhaFiz/dmYNmUQ/TunXbXAvm+fOjz02x7rlXe5ofcVs//Pmx3925dDjpbTh18UoIIaz4lQgrZelXJTSB3H+Q6cCsM+pBa0Hdh90EtaVWtog5hBCKsQ36QYcQwpajelA3aWsLrbwc5n8uHFTvxAxoTaibtrX2XQyrmBdAv2YG9Dzqn1ShbrutJVt5ecxvmvFhDrQ21G22tfTesnXMZkEvh9pqW2tsZYuYTYPWiLpOW2tsZauYzYPWjHq1tpZuZY+YXYBeCbXWttbaytYxL4B+3TzoRdiXVbe17lY+5MJAMbbRD+gQQtjywWW1ba22lb8+5Ob8uwO9Gmpp2Joge8PsFjSw84OcBehhUHuDPcxbbL1iXgC9xzXoRdg/uoY9HOS33J/nbEBXgW0F97AfeMgB8kPQ45mB7mfzkLC14a7yqZ3bGUHOHnQd2BLA63zsLEfIgG4Jd1vQm35eMmfEj4J+fi+gB2G//4OZ23r7m7c5YYC2CxzAgDYNHMCANoscvIAm5JGMlF+PihCb6XAICKAJATQhKWZoRmhCQxOitaGpaOIJNJwJIwchgCYE0ISwKCQ0NCFOGpqCJjQ0IYAmhEUhITQ0ATQhgCYE0IREXBQWBYtC4if/A99JRb5NjBOfAAAAAElFTkSuQmCC">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIkFzc2lzdGFudCBUZWxlZ3JhbSBEU0EiLCAic2hvcnRfbmFtZSI6ICJEU0EgQXNzaXN0YW50IiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiMwYjExMjAiLCAidGhlbWVfY29sb3IiOiAiIzBiMTEyMCIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQUxRQUFBQzBDQVlBQUFBOXpRWXlBQUFJZGtsRVFWUjQydTNkVFc5VVZSekg4WE1uWFpob01VS0xTOEhJZzFMS2cyNVVuaXFpYkkxN1VWd29vUGdLV1BFS0xMb1FLQXA3NDFaRlExeXBnQW8xb1NNc2ZBRUVFbmZzeGtVN3RBeTM3ZHlIYy80UDUvdExtcEFtd015OW4vbk4vNXg1dU1XVHoyem9CVUtjcE1NaElJQW1CTkNFQUpvUVFKTjhNeEpDd1ZFZ05EUWhnQ1lrK3NqQnhFRm9hRUpZRkJKQ1F4TUNhQUpvUWx6TTBFelFoRVVoSVl3Y2hLUm9hQXFhME5DRUFKb1FRQk5TYllabWlDWTBOQ0ZxRzVxMGtSMmZ6VGIrTjI1K1BzbUJiSmppcVhVdjhFVXpBbmhCRHVnc0FBTzhLZWl4VFlBZUJIenlwcG5iZW5ONkJ5Y00wSEVnMzdsMHVQYmYzZlRlOThBR3RBemlKbkJUUU04WmR6R2FLZWpKQ3BCVEFtNFQrR3lHc0xNRFBTeGtUWWliNHM0SmRqRTZ0cm1YQitRYkxoQTN3VDA3dlJQUVFBWTJvSTFnOWdTNUtteXZxRjJDemhseTdyQ0wwWEZmb0NjL3ZRSGtpckJueit6MEJIcEx6dy9tdjRCY0UvYnNtVjJBMWc0WnpIWGFlaGVnYVdYYUd0QVpZVDUxOGNyRFA1OCtNZ1ZxUU52RTNJYzhmZUgrdzkrZFBMcFdIV3hQcUUyQ0xzT3NCZkxTTmw0S2VUQjkySnB3bDhHMmhyb1lIZC9hczRYNVQzV1loMFZzQVhjNTZ0MkF6Z0Z6MlVqUk5CcEdFc3VvaXpYcmJZRGUvb2tPekUzYjJFcHJsNkgrKzR2ZGdQYUFPUlZpYmJndG9sWVBXaEp6akpIQzJraGlEWFd4WnYyTFBiMlkvMGlPT1ZZYlA3aDdMend4dnM1a2E1ZWpmaG5RbWpISGF1TUhkKzg5OXJzMllhZHFiU3VvellDT2dUbG1HdzhiUzYwOWlCclFDdG81NWdLdkN1UlVyZDBtYmdzdHJRNTBMTXdwUjRxbTBUeVNhRWRkckZuL1VrOFA1dXV0WXRiYXh0WmJ1eHoxSzBwQVA2c0k5SW5yalRGYlIyd0Y5MlB6OUplQVhoRnpWZEF4OTR3bEljZUdYWGNrS1cxcEJhaFZnRzZDT1JmSUdtRnJSSzN5Ry95cmpocHRiN24xZnpRbnh1MnNlaHcxZmlxb00zK05GYm1mc25hV0JHSXhtbTc3L1BtVTg2U3VvVk0rNnEyMHNlYjdvNjJsTzVMOXZQM0VOZHJZNFgzY2Z1S2FtQ2xWRFIzejBlNnRqVFhkYjAwdExRWjZJbEU3NTRoWXc3R1lFSHIyN1lnOU54aFlNWk9HTFMzZ1NtU1hZK0w0TlFSa2tQbnpuT0V1Qiszc3VLVnptYUVKY1FGNjR2aFYyam1qbGg0ODN6UTBJZFZBcDF3TVh1V0laN2s0dkpySG9wQnhnOFVoSXdjaEsyU2s3RVVPUWxwUEltZkpHbnJpMk8rTUd3M3p6bGYvbWgwN0JzKy9nMFVoYVFPekpkVGxOUjE1VVFobmU4MXNGWFYyYng4bFBzY1BkN3NjMjQ3OXh2d2NBYTUyMUlQbmVkQ0I2VVVoaWRQQ05MWElvcERFSENsc29jN3NRN0trT3REdlB0cklRVnNJTDZ5QU9YMUJXNTZodDMzOEswb2p4V0l6eC9hUWZPUmdoeU92QlY3cTg4ME16YWpoYklabWlBYXpvMEdhaGdhenF3QWF6SUFtNlFObVFJczNhcXAvaXl3QlhSUkZpUG5qRFhNYkVITWZOV0o2bzZGckFHeUNtcm1aa2FOUm1sNkxaRG1BZFZCcndCemoyaXlBZGpJengzeEhITTJjS2VqVFI2WWV1ZVplNmtWYmpNV2RGT2FUUjlkR3VVWjRZdEQrM3d0ZDlXbTJLdEkybTF6eitOWGlzakR3ZnVpRWFiTWhHVFVZT2FLTUhWWGJxU3FzTXJpYU1LOTIvejJNR3lLZ3k2NCs2cVdwbHdLbW1XWE9kL1Jyck53NnU4ZjA0ckFPYW11WVU3YnpyYk43WWw5akpaL1VYUlRGQkpjQ3MvZTk1OFM3SEQ1ZS9tYXhwbitIdzkwdVI2eXhJeFpxRFE4U0w0dEJWN3NjRnA5K1UySE9hZHhJQnZyVzJiMW1kenBpUU14bGZCazh6NE1Pb29EMjl1MmpNZmFrMndTWkVyTzJ2ZWRFM3o3S0YrcW1nc25DTXBNcnliTHpRZHFib1JNVjlOeTVmY25tNkJSalIxWFVxZkZManh1RDUzZnUzTDVVRjY4bnNWRDNmeS9SNUEvdTNzdnlYSXg0dldPbmoweUZVeGV2aE9rTDkxZHNzYlpPL0dxb2MycG4yWkVqNFpWa1YzdGFrb2kzZlZvTjk2Zjh2RHE4a3V6Y3VmMGd5UEIrcER6dnJtZm8yQytGVzR6bmNVTUU5T0NqVmN1cmh0WmJ1c3J0ZjNyL3R3bDNOL2I3QnEyNXBhMmlIdloyOTl2NXYxL2U5ZHpRS1JlRk1vdER6NmlyWXZhNkdGeGNGQXA0bmp0L2dLWjJocmwwdkR4L0lMa3ROU05IaWxuYUUycHRtTFdzaGNSQVM3UzBsNFdpaFdjUXFmUGJrWmlnbDN2L25iYVcxb2lueXUyUmJHY3BVNklqUjFmb1VaekQvclRrZm5OWDhObTNJL2RZa24wNTNPSThyWEVScUdGblE5WDdvYnZuNVY2MXNvUmErNDZHaHZNcHVpalVzbUsyZ0ZvclpvMmZEVlVCdXV4UkRXcDdtS1hiZVI2MDlBaTk4Tk9ka1QwWVZWSEhobDNsLzlEd2hxUHV6SlFLUjUyZ1JiU0M5MHRyMmRMVHVEV25lU0dvOWtPeTNaazNUTXhwc2RvNlJmTkhHVFZLemh1TFFpV282KzVSTjRWWTUrK3JtSnNWWVZhN3l5RjlrRktqdG9CWjQza3lBMXJERmxFVDFNTUNyVHRpNkptYmcwYlFtaGFGaXovZG1ZTm1VUS9UdW5YYlhBdm0rZk9qejAyeDdybFhlNW9mY1ZzLy9QbXgzOTI1ZERqcGJUaDE4VW9JSWF6NGxRZ3JaZWxYSlRTQjNIK1E2Y0NzTStwQmEwSGRoOTBFdGFWV3RvZzVoQkNLc1EzNlFZY1F3cGFqZWxBM2FXc0xyYndjNW44dUhGVHZ4QXhvVGFpYnRyWDJYUXlybUJkQXYyWUc5RHpxbjFTaGJydXRKVnQ1ZWN4dm12RmhEclEyMUcyMnRmVGVzblhNWmtFdmg5cHFXMnRzWll1WVRZUFdpTHBPVzJ0c1phdVl6WVBXakhxMXRwWnVaWStZWFlCZUNiWFd0dGJheXRZeEw0QiszVHpvUmRpWFZiZTE3bFkrNU1KQU1iYlJEK2dRUXRqeXdXVzFiYTIybGI4KzVPYjh1d085R21wcDJKb2dlOFBzRmpTdzg0T2NCZWhoVUh1RFBjeGJiTDFpWGdDOXh6WG9SZGcvdW9ZOUhPUzMzSi9uYkVCWGdXMEY5N0FmZU1nQjhrUFE0NW1CN21memtMQzE0YTd5cVozYkdVSE9IblFkMkJMQTYzenNMRWZJZ0c0SmQxdlFtMzVlTW1mRWo0SitmaStnQjJHLy80T1oyM3I3bTdjNVlZQzJDeHpBZ0RZTkhNQ0FOb3NjdklBbTVKR01sRitQaWhDYjZYQUlDS0FKQVRRaEtXWm9SbWhDUXhPaXRhR3BhT0lKTkp3Skl3Y2hnQ1lFMElTd0tDUTBOQ0ZPR3BxQ0pqUTBJWUFtaEVVaElUUTBBVFFoZ0NZRTBJUkVYQlFXQll0QzRpZi9BOTlKUmI1TmpCT2ZBQUFBQUVsRlRrU3VRbUNDIiwgInNpemVzIjogIjE4MHgxODAiLCAidHlwZSI6ICJpbWFnZS9wbmcifV19">
+<title>Assistant Interactif Telegram DSA v25 (Onglet Hacking/Piratage A/B • Site WebApp • Boutons Natifs iPhone)</title>
+<style>
+  :root {
+    --bg: #0b1120;
+    --card: #162032;
+    --border-subtle: #283548;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --accent: #3b82f6;
+    --accent-hover: #2563eb;
+    --purple: #8b5cf6;
+    --pink: #ec4899;
+    --amber: #f59e0b;
+    --success: #10b981;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    --input-bg: #090e17;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding: 14px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .container {
+    max-width: 1220px;
+    margin: 0 auto;
+  }
+
+  /* Radios invisibles pour navigation CSS + JS */
+  .scen-radio, .ttype-radio, .pmode-radio, .gmode-radio, .lmode-radio, .var-radio {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+    opacity: 0;
+  }
+
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    background: var(--card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+  }
+  header h1 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .version-badge {
+    background: rgba(16, 185, 129, 0.2);
+    border: 1px solid #10b981;
+    color: #6ee7b7;
+    font-size: 0.72rem;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-weight: 700;
+  }
+  header p {
+    font-size: 0.81rem;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+
+  /* Countdown Box */
+  .timer-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--input-bg);
+    border: 1px solid var(--border-subtle);
+    padding: 10px 14px;
+    border-radius: 10px;
+    min-width: 270px;
+  }
+  .status-dot {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: var(--success);
+    box-shadow: 0 0 10px var(--success);
+    flex-shrink: 0;
+  }
+  .status-dot.waiting {
+    background: var(--warning);
+    box-shadow: 0 0 10px var(--warning);
+  }
+  .timer-info { flex: 1; }
+  .timer-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .timer-display {
+    font-size: 1.08rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .btn {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 8px 13px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.81rem;
+    cursor: pointer;
+    transition: 0.15s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    text-decoration: none;
+  }
+  .btn:hover { background: var(--accent-hover); }
+  .btn-success { background: var(--success); }
+  .btn-success:hover { background: #059669; }
+  .btn-purple { background: var(--purple); }
+  .btn-purple:hover { background: #7c3aed; }
+  .btn-pink { background: var(--pink); color: #fff; }
+  .btn-pink:hover { background: #db2777; }
+  .btn-amber { background: var(--amber); color: #090e17; }
+  .btn-amber:hover { background: #d97706; color: #fff; }
+  .btn-outline {
+    background: transparent;
+    border: 1px solid var(--border-subtle);
+    color: var(--muted);
+  }
+  .btn-outline:hover {
+    color: #fff;
+    border-color: var(--muted);
+  }
+
+  /* NOUVEAU : Sélecteur rapide GROUPE vs CANAL */
+  .target-switch-bar {
+    background: rgba(59, 130, 246, 0.1);
+    border: 1px solid rgba(59, 130, 246, 0.45);
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  #scen-history:checked ~ .target-switch-bar,
+  #scen-bot:checked ~ .target-switch-bar {
+    display: none;
+  }
+  .target-switch-title {
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: #93c5fd;
+  }
+  .target-switch-pills {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .ttype-pill {
+    background: var(--input-bg);
+    border: 2px solid var(--border-subtle);
+    color: var(--text);
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+    transition: 0.15s;
+  }
+  #ttype-group:checked ~ .target-switch-bar label[for="ttype-group"],
+  #ttype-channel:checked ~ .target-switch-bar label[for="ttype-channel"] {
+    background: var(--accent);
+    border-color: #60a5fa;
+    color: #fff;
+    box-shadow: 0 0 12px rgba(59, 130, 246, 0.35);
+  }
+
+  /* 5 Onglets principaux */
+  .tabs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .tab-label {
+    background: var(--card);
+    border: 2px solid var(--border-subtle);
+    color: var(--text);
+    padding: 12px 13px;
+    border-radius: 10px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.15s;
+    display: block;
+    user-select: none;
+  }
+  .tab-label:hover { border-color: #475569; }
+  .tab-label.porn-tab {
+    border-color: rgba(236, 72, 153, 0.45);
+  }
+  .tab-title {
+    font-weight: 700;
+    font-size: 0.88rem;
+    display: block;
+    margin-bottom: 3px;
+  }
+  .tab-desc {
+    font-size: 0.74rem;
+    color: var(--muted);
+    display: block;
+  }
+
+  #scen-porn:checked ~ .tabs label[for="scen-porn"] {
+    border-color: var(--pink);
+    background: rgba(236, 72, 153, 0.16);
+  }
+  #scen-group:checked ~ .tabs label[for="scen-group"],
+  #scen-linksonly:checked ~ .tabs label[for="scen-linksonly"],
+  #scen-bot:checked ~ .tabs label[for="scen-bot"],
+  #scen-history:checked ~ .tabs label[for="scen-history"] {
+    border-color: var(--accent);
+    background: rgba(59, 130, 246, 0.16);
+  }
+
+  /* Sous-options pour Onglets 1, 2 et 3 */
+  .sub-options {
+    background: rgba(139, 92, 246, 0.09);
+    border: 1px solid rgba(139, 92, 246, 0.42);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+    display: none;
+  }
+  .sub-options.porn-sub {
+    background: rgba(236, 72, 153, 0.09);
+    border-color: rgba(236, 72, 153, 0.45);
+  }
+  #scen-porn:checked ~ .sub-porn-box { display: block; }
+  #scen-group:checked ~ .sub-group-box { display: block; }
+  #scen-linksonly:checked ~ .sub-linksonly-box { display: block; }
+
+  .sub-options-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #ddd6fe;
+    margin-bottom: 8px;
+  }
+  .sub-options.porn-sub .sub-options-title {
+    color: #fbcfe8;
+  }
+  .sub-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+  }
+  .sub-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  @media (max-width: 720px) {
+    .sub-grid-2 { grid-template-columns: 1fr; }
+  }
+  .sub-label {
+    background: var(--input-bg);
+    border: 2px solid var(--border-subtle);
+    color: var(--text);
+    padding: 11px 13px;
+    border-radius: 8px;
+    text-align: left;
+    cursor: pointer;
+    display: block;
+    user-select: none;
+  }
+  .sub-label strong {
+    display: block;
+    font-size: 0.84rem;
+    color: #fff;
+    margin-bottom: 3px;
+  }
+  .sub-label span {
+    font-size: 0.73rem;
+    color: var(--muted);
+    display: block;
+  }
+
+  /* États actifs des sous-options */
+  #pmode-content:checked ~ .sub-porn-box label[for="pmode-content"],
+  #pmode-vip:checked ~ .sub-porn-box label[for="pmode-vip"],
+  #pmode-links:checked ~ .sub-porn-box label[for="pmode-links"] {
+    border-color: var(--pink);
+    background: rgba(236, 72, 153, 0.2);
+  }
+  #pmode-fakevip:checked ~ .sub-porn-box label[for="pmode-fakevip"] {
+    border-color: var(--amber);
+    background: rgba(245, 158, 11, 0.18);
+  }
+  .sub-grid-4 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+  }
+  .law-box.amber-box {
+    border-color: rgba(245, 158, 11, 0.55);
+    background: rgba(245, 158, 11, 0.06);
+  }
+  .law-box.amber-box .law-multiline {
+    color: #fcd34d;
+  }
+  .active-mode-banner {
+    background: rgba(59, 130, 246, 0.12);
+    border: 1px solid rgba(59, 130, 246, 0.4);
+    color: #bfdbfe;
+    border-radius: 8px;
+    padding: 7px 11px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .js-off-warning {
+    display: block;
+    background: rgba(239, 68, 68, 0.18);
+    border: 1px solid #ef4444;
+    color: #fecaca;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    margin-bottom: 14px;
+  }
+  body.js-active .js-off-warning {
+    display: none;
+  }
+  @keyframes pulseUpdate {
+    0% { border-color: #10b981; box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.35); }
+    100% { border-color: #374151; box-shadow: none; }
+  }
+  .output-box.updated-flash {
+    animation: pulseUpdate 0.55s ease;
+  }
+  #gmode-orig:checked ~ .sub-group-box label[for="gmode-orig"],
+  #gmode-vip:checked ~ .sub-group-box label[for="gmode-vip"],
+  #lmode-hub:checked ~ .sub-linksonly-box label[for="lmode-hub"],
+  #lmode-repeat:checked ~ .sub-linksonly-box label[for="lmode-repeat"] {
+    border-color: #a855f7;
+    background: rgba(168, 85, 247, 0.18);
+  }
+
+  /* Barre des 3 Variantes Gagnantes (100% cliquables !) */
+  .variant-bar {
+    background: rgba(16, 185, 129, 0.08);
+    border: 1px solid rgba(16, 185, 129, 0.38);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 16px;
+  }
+  #scen-history:checked ~ .variant-bar {
+    display: none;
+  }
+  .variant-title {
+    font-size: 0.83rem;
+    font-weight: 700;
+    color: #6ee7b7;
+    margin-bottom: 8px;
+  }
+  .variant-pills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 8px;
+  }
+  .var-pill {
+    background: var(--input-bg);
+    border: 2px solid var(--border-subtle);
+    color: var(--text);
+    padding: 9px 12px;
+    border-radius: 9px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+    transition: 0.15s;
+    display: block;
+  }
+  .var-pill small {
+    display: block;
+    font-size: 0.71rem;
+    color: var(--muted);
+    font-weight: 400;
+    margin-top: 2px;
+  }
+  #var-1:checked ~ .variant-bar label[for="var-1"],
+  #var-2:checked ~ .variant-bar label[for="var-2"],
+  #var-3:checked ~ .variant-bar label[for="var-3"] {
+    background: rgba(16, 185, 129, 0.18);
+    border-color: var(--success);
+    color: #fff;
+  }
+  #var-1:checked ~ .variant-bar label[for="var-1"] small,
+  #var-2:checked ~ .variant-bar label[for="var-2"] small,
+  #var-3:checked ~ .variant-bar label[for="var-3"] small {
+    color: #a7f3d0;
+  }
+
+  /* Affichage conditionnel entre Générateur et Onglet Suivi */
+  .generator-view { display: grid; grid-template-columns: 1fr 1.48fr; gap: 16px; }
+  @media (max-width: 880px) { .generator-view { grid-template-columns: 1fr; } }
+  .history-view { display: none; }
+
+  #scen-history:checked ~ .generator-view { display: none; }
+  #scen-history:checked ~ .history-view { display: block; }
+
+  /* Champs conditionnels selon le scénario */
+  .bot-only-field, .bot-no-ticket-box {
+    display: none;
+  }
+  #scen-bot:checked ~ .generator-view .bot-only-field,
+  #scen-bot:checked ~ .generator-view .bot-no-ticket-box {
+    display: block;
+  }
+  #scen-bot:checked ~ .generator-view .ticket-id-reminder {
+    display: none;
+  }
+
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 16px;
+  }
+  .panel h2 {
+    font-size: 1.02rem;
+    margin-bottom: 12px;
+    padding-bottom: 9px;
+    border-bottom: 1px solid var(--border-subtle);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .form-group { margin-bottom: 12px; }
+  label.field-label {
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #e2e8f0;
+  }
+  .opt-tag {
+    font-size: 0.7rem;
+    background: #1e293b;
+    color: #94a3b8;
+    padding: 1px 6px;
+    border-radius: 4px;
+    margin-left: 5px;
+    font-weight: 500;
+  }
+  .req-tag {
+    font-size: 0.7rem;
+    background: rgba(59, 130, 246, 0.2);
+    color: #93c5fd;
+    padding: 1px 6px;
+    border-radius: 4px;
+    margin-left: 5px;
+    font-weight: 600;
+  }
+  .hint {
+    font-size: 0.74rem;
+    color: var(--muted);
+    margin-bottom: 5px;
+  }
+  input[type="text"], textarea {
+    width: 100%;
+    background: var(--input-bg);
+    border: 1px solid var(--border-subtle);
+    color: var(--text);
+    padding: 9px 11px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-family: inherit;
+  }
+  input[type="text"]:focus, textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+  }
+  textarea {
+    resize: vertical;
+    min-height: 86px;
+  }
+  .step-card {
+    background: var(--input-bg);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 13px;
+    margin-bottom: 13px;
+  }
+  .step-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .step-badge {
+    background: rgba(59, 130, 246, 0.2);
+    color: #60a5fa;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    text-transform: uppercase;
+  }
+  .step-badge.email-badge {
+    background: rgba(245, 158, 11, 0.2);
+    color: #fbbf24;
+  }
+  .char-badge {
+    background: rgba(16, 185, 129, 0.18);
+    color: #6ee7b7;
+    font-size: 0.72rem;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-weight: 600;
+  }
+  .step-title {
+    font-weight: 700;
+    font-size: 0.9rem;
+    flex: 1;
+  }
+  .output-box {
+    background: #111827;
+    border: 1px dashed #374151;
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.81rem;
+    color: #e5e7eb;
+    white-space: pre-wrap;
+    word-break: break-word;
+    margin-top: 6px;
+    user-select: all;
+    -webkit-user-select: all;
+  }
+
+  /* NOUVEAU v20 : Module Escalade & Récidive (Forcer la suppression du groupe entier) */
+  .escalation-box {
+    background: rgba(239, 68, 68, 0.08);
+    border: 1px solid rgba(239, 68, 68, 0.45);
+    border-radius: 10px;
+    padding: 12px 13px;
+    margin-bottom: 12px;
+  }
+  .escalation-title {
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: #fca5a5;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .esc-check-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .esc-check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    background: var(--input-bg);
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+    padding: 8px 10px;
+    cursor: pointer;
+    font-size: 0.79rem;
+    color: #e2e8f0;
+    user-select: none;
+    transition: 0.15s;
+  }
+  .esc-check-item:hover {
+    border-color: #f87171;
+  }
+  .esc-check-item input[type="checkbox"] {
+    margin-top: 3px;
+    accent-color: #ef4444;
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .esc-check-item strong {
+    display: block;
+    color: #fff;
+    font-size: 0.8rem;
+  }
+  .esc-check-item span {
+    display: block;
+    font-size: 0.72rem;
+    color: var(--muted);
+  }
+  .esc-prev-wrap {
+    margin-top: 9px;
+    display: none;
+  }
+  .esc-prev-wrap.visible {
+    display: block;
+  }
+  .esc-active-badge {
+    display: none;
+    background: rgba(239, 68, 68, 0.22);
+    border: 1px solid #ef4444;
+    color: #fca5a5;
+    font-size: 0.71rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+  }
+  .esc-active-badge.show {
+    display: inline-block;
+  }
+
+  .guide-box {
+    background: rgba(16, 185, 129, 0.08);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    border-radius: 10px;
+    padding: 11px 13px;
+    margin-top: 12px;
+    font-size: 0.79rem;
+  }
+  .guide-box strong {
+    color: #6ee7b7;
+    display: block;
+    margin-bottom: 4px;
+    font-size: 0.83rem;
+  }
+  .warn-box {
+    background: rgba(245, 158, 11, 0.12);
+    border: 1px solid rgba(245, 158, 11, 0.5);
+    border-radius: 8px;
+    padding: 9px 12px;
+    margin-top: 10px;
+    font-size: 0.78rem;
+    color: #fde68a;
+  }
+  .no-ticket-banner {
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid #10b981;
+    color: #a7f3d0;
+    padding: 9px 12px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    margin-top: 10px;
+    font-weight: 600;
+  }
+
+  /* Deux Boîtes Séparées pour les Liens Officiels Alignés 1 par ligne */
+  .law-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 8px;
+  }
+  @media (max-width: 780px) {
+    .law-grid-2 { grid-template-columns: 1fr; }
+  }
+  .law-box {
+    background: #111827;
+    border: 1px solid #1e3a8a;
+    border-radius: 9px;
+    padding: 10px 12px;
+  }
+  .law-box.pink-box {
+    border-color: rgba(236, 72, 153, 0.5);
+    background: rgba(236, 72, 153, 0.05);
+  }
+  .law-box.blue-box {
+    border-color: rgba(59, 130, 246, 0.5);
+    background: rgba(59, 130, 246, 0.05);
+  }
+  .law-box-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 6px;
+    flex-wrap: wrap;
+  }
+  .law-box-title {
+    font-size: 0.79rem;
+    font-weight: 700;
+    color: #f8fafc;
+  }
+  .law-multiline {
+    background: #090e17;
+    border: 1px dashed #334155;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.75rem;
+    color: #93c5fd;
+    white-space: pre-wrap;
+    word-break: break-all;
+    line-height: 1.65;
+    user-select: all;
+    -webkit-user-select: all;
+  }
+  .law-box.pink-box .law-multiline {
+    color: #f9a8d4;
+  }
+  .law-legend {
+    font-size: 0.7rem;
+    color: var(--muted);
+    margin-top: 5px;
+    line-height: 1.4;
+  }
+
+  .law-links {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 8px;
+  }
+  .law-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111827;
+    border: 1px solid #1f2937;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 0.78rem;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .law-item code {
+    color: #93c5fd;
+    word-break: break-all;
+    user-select: all;
+    -webkit-user-select: all;
+  }
+
+  .personal-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 7px;
+    margin-top: 8px;
+  }
+  .personal-card {
+    background: #111827;
+    border: 1px solid #1e3a8a;
+    border-radius: 7px;
+    padding: 7px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .personal-card.highlight-card {
+    border-color: #10b981;
+    background: rgba(16, 185, 129, 0.07);
+  }
+  .personal-info-lbl {
+    font-size: 0.69rem;
+    color: var(--muted);
+    display: block;
+  }
+  .personal-info-val {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #f8fafc;
+    user-select: all;
+    word-break: break-all;
+  }
+  .ext-links {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+  }
+  .ext-link {
+    text-decoration: none;
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 6px;
+    font-size: 0.77rem;
+    font-weight: 600;
+    display: inline-block;
+  }
+  .ext-link:hover { border-color: var(--accent); color: #93c5fd; }
+
+  /* Historique & Suivi */
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .stat-card {
+    background: var(--input-bg);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 12px 14px;
+  }
+  .stat-val {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #fff;
+  }
+  .stat-lbl {
+    font-size: 0.76rem;
+    color: var(--muted);
+  }
+  .history-item {
+    background: var(--input-bg);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .history-item.banned {
+    border-color: rgba(16, 185, 129, 0.55);
+    background: rgba(16, 185, 129, 0.06);
+  }
+  .history-meta {
+    flex: 1;
+    min-width: 240px;
+  }
+  .history-title {
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: #fff;
+    margin-bottom: 3px;
+  }
+  .history-sub {
+    font-size: 0.77rem;
+    color: var(--muted);
+    word-break: break-all;
+  }
+  .history-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .check-effective {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #162032;
+    border: 1px solid #334155;
+    padding: 7px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #e2e8f0;
+    user-select: none;
+  }
+  .history-item.banned .check-effective {
+    background: rgba(16, 185, 129, 0.2);
+    border-color: #10b981;
+    color: #6ee7b7;
+  }
+
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--success);
+    color: #fff;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.88rem;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+    z-index: 9999;
+  }
+  .toast.show { opacity: 1; }
+  .finish-bar {
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    border-radius: 10px;
+    padding: 12px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  /* Fallback CSS pur si JS est coupé */
+  .css-fallback-text { display: none; }
+  body:not(.js-active) #scen-porn:checked ~ .generator-view .txt-porn { display: block; }
+  body:not(.js-active) #scen-group:checked ~ .generator-view .txt-group { display: block; }
+  body:not(.js-active) #scen-linksonly:checked ~ .generator-view .txt-linksonly { display: block; }
+  body:not(.js-active) #scen-bot:checked ~ .generator-view .txt-bot { display: block; }
+  body:not(.js-active) .js-only-box { display: none; }
+  body.js-active .css-fallback-text { display: none !important; }
+  body.js-active .js-only-box { display: block; }
+
+  /* v23 : Boutons natifs 100% fiables (zéro hack radio/CSS ~) */
+  button.tab-label, button.ttype-pill, button.sub-label, button.var-pill {
+    font-family: inherit;
+    width: 100%;
+    appearance: none;
+    -webkit-appearance: none;
+  }
+  button.ttype-pill {
+    width: auto;
+  }
+  .tab-label.is-active {
+    border-color: var(--accent) !important;
+    background: rgba(59, 130, 246, 0.18) !important;
+    box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.4);
+  }
+  .tab-label.porn-tab.is-active {
+    border-color: var(--pink) !important;
+    background: rgba(236, 72, 153, 0.18) !important;
+    box-shadow: 0 0 0 1px rgba(236, 72, 153, 0.45);
+  }
+  .ttype-pill.is-active {
+    background: var(--accent) !important;
+    border-color: #60a5fa !important;
+    color: #fff !important;
+    box-shadow: 0 0 12px rgba(59, 130, 246, 0.35);
+  }
+  .sub-options.is-visible {
+    display: block !important;
+  }
+  .sub-porn-box .sub-label.is-active {
+    border-color: var(--pink) !important;
+    background: rgba(236, 72, 153, 0.2) !important;
+  }
+  .sub-porn-box .sub-label[data-val="fakevip"].is-active {
+    border-color: var(--amber) !important;
+    background: rgba(245, 158, 11, 0.2) !important;
+  }
+  .sub-group-box .sub-label.is-active,
+  .sub-linksonly-box .sub-label.is-active {
+    border-color: #a855f7 !important;
+    background: rgba(168, 85, 247, 0.2) !important;
+  }
+  .var-pill.is-active {
+    background: rgba(16, 185, 129, 0.2) !important;
+    border-color: var(--success) !important;
+    color: #fff !important;
+  }
+  .var-pill.is-active small {
+    color: #a7f3d0 !important;
+  }
+  .esc-check-item.is-active {
+    border-color: #ef4444 !important;
+    background: rgba(239, 68, 68, 0.14) !important;
+  }
+  .is-hidden {
+    display: none !important;
+  }
+  .bot-only-field.is-visible,
+  .bot-no-ticket-box.is-visible {
+    display: block !important;
+  }
+  .history-view.is-visible {
+    display: block !important;
+  }
+
+
+  /* v24 : Nouvel onglet Site Web / WebApp lié à Telegram */
+  .tab-label.webapp-tab {
+    border-color: rgba(14, 165, 233, 0.45);
+  }
+  .tab-label.webapp-tab.is-active {
+    border-color: #0ea5e9 !important;
+    background: rgba(14, 165, 233, 0.18) !important;
+    box-shadow: 0 0 0 1px rgba(14, 165, 233, 0.45);
+  }
+  .webapp-only-field {
+    display: none;
+  }
+  .webapp-only-field.is-visible {
+    display: block !important;
+  }
+
+
+  /* v25 : Nouvel onglet Hacking / Piratage payant (Option A & Option B) */
+  .tab-label.hack-tab {
+    border-color: rgba(239, 68, 68, 0.45);
+  }
+  .tab-label.hack-tab.is-active {
+    border-color: #ef4444 !important;
+    background: rgba(239, 68, 68, 0.16) !important;
+    box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.45);
+  }
+  .sub-options.hack-sub {
+    background: rgba(239, 68, 68, 0.08);
+    border-color: rgba(239, 68, 68, 0.45);
+  }
+  .sub-options.hack-sub .sub-options-title {
+    color: #fca5a5;
+  }
+  .sub-hack-box .sub-label.is-active {
+    border-color: #ef4444 !important;
+    background: rgba(239, 68, 68, 0.2) !important;
+  }
+  .law-box.red-box {
+    border-color: rgba(239, 68, 68, 0.55);
+    background: rgba(239, 68, 68, 0.06);
+  }
+  .law-box.red-box .law-multiline {
+    color: #fca5a5;
+  }
+
+
+  /* PWA iPhone : Safe-Area (Dynamic Island / barre d'accueil) + anti-zoom iOS + clics instantanés */
+  body {
+    padding-top: max(14px, env(safe-area-inset-top));
+    padding-bottom: max(24px, env(safe-area-inset-bottom));
+    padding-left: max(14px, env(safe-area-inset-left));
+    padding-right: max(14px, env(safe-area-inset-right));
+    -webkit-text-size-adjust: 100%;
+  }
+  button, .btn, .tab-label, .ttype-pill, .sub-label, .var-pill, .esc-check-item {
+    touch-action: manipulation;
+  }
+  @media (max-width: 768px) {
+    input[type="text"], textarea {
+      font-size: 16px;
+    }
+  }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+  <!-- Radios invisibles pour navigation CSS + JS (100% corrigés !) -->
+
+
+
+
+<!-- NOUVEAU : Sélecteur Type de cible (Groupe de discussion vs Canal Telegram) -->
+
+<!-- Sous-modes pour l'Onglet 1 (Pornographie & Femmes à leur insu : Option A Contenu | Option B VIP | Option C Liens) -->
+
+
+
+<!-- Sous-modes pour l'Onglet 2 (CSAM / Mineures : Option A Contenu présent/supprimé | Option B VIP) -->
+
+<!-- Sous-modes pour l'Onglet 3 (Tour de contrôle / Liens CSAM — SANS le mot VIP) -->
+
+<!-- 3 Variantes Gagnantes (Correction du bug : name="var" sur les 3 !) -->
+
+
+<header>
+    <div>
+      <h1>
+        🛡️ Assistant Telegram DSA v25.0
+        <span class="version-badge">PWA iPhone Plein Écran • GitHub Pages • Hacking A/B • Site WebApp • Escalade</span>
+      </h1>
+      <p>Zéro nom de groupe parasite à effacer • Textes courts et percutants (4 lignes max) • Bascule automatique entre <strong>Groupe</strong> et <strong>Canal</strong> en 1 clic.</p>
+    </div>
+    <div class="timer-box">
+      <div id="statusDot" class="status-dot"></div>
+      <div class="timer-info">
+        <div id="timerLabel" class="timer-label">Statut du compte</div>
+        <div id="timerDisplay" class="timer-display">🟢 Prêt à signaler</div>
+      </div>
+      <button class="btn btn-outline" type="button" onclick="resetTimer()" title="Réinitialiser le compteur">↺</button>
+    </div>
+  </header>
+
+  <div class="js-off-warning">
+    ⚠️ JavaScript est bloqué dans cet aperçu : les boutons de variantes et d'options ne peuvent pas s'actualiser ici. Ouvre ce fichier directement dans <strong>Chrome</strong> ou <strong>Safari</strong> pour que tout fonctionne en 1 clic !
+  </div>
+
+  <!-- 5 Onglets Principaux -->
+  <div class="tabs">
+    <button type="button" class="tab-label porn-tab" data-group="scen" data-val="porn" onclick="setMode('scen', 'porn')">
+      <span class="tab-title">🔞 1. Porno / Femmes à leur insu</span>
+      <span class="tab-desc">Option A : Contenu • Option B : VIP • Option C : Liens • Option D : Faux VIP / Usurpation.</span>
+    </button>
+    <button type="button" class="tab-label" data-group="scen" data-val="group" onclick="setMode('scen', 'group')">
+      <span class="tab-title">📁 2. CSAM / Femmes Ados Mineures</span>
+      <span class="tab-desc">Option A : Contenu présent ou supprimé • Option B : Vente VIP / Aperçus.</span>
+    </button>
+    <button type="button" class="tab-label" data-group="scen" data-val="linksonly" onclick="setMode('scen', 'linksonly')">
+      <span class="tab-title">🔗 3. Tour de Contrôle / Que des Liens</span>
+      <span class="tab-desc">Canal ou groupe qui partage les liens des groupes (ex: PRL Échange / SLEW / JAVANA).</span>
+    </button>
+    <button type="button" class="tab-label" data-group="scen" data-val="bot" onclick="setMode('scen', 'bot')">
+      <span class="tab-title">🤖 4. Signaler un Bot</span>
+      <span class="tab-desc">Formule originale v1/v6 pour faire sauter un @bot directement (Sans Ticket ID).</span>
+    </button>
+    <button type="button" class="tab-label webapp-tab" data-group="scen" data-val="webapp" onclick="setMode('scen', 'webapp')">
+      <span class="tab-title">🌐 5. Site Web / WebApp lié</span>
+      <span class="tab-desc">Faux Telegram web (ex: connexion via bot, impossible de copier les liens de posts).</span>
+    </button>
+    <button type="button" class="tab-label hack-tab" data-group="scen" data-val="hack" onclick="setMode('scen', 'hack')">
+      <span class="tab-title">💻 6. Hacking / Piratage</span>
+      <span class="tab-desc">Option A : Piratage de comptes (Insta/Snap) • Option B : Outils, comptes volés &amp; arnaque.</span>
+    </button>
+    <button type="button" class="tab-label" data-group="scen" data-val="history" onclick="setMode('scen', 'history')">
+      <span class="tab-title">📊 7. Suivi &amp; Bannis (<span id="tabCountBadge">0</span>)</span>
+      <span class="tab-desc">Historique de tes groupes, canaux, sites et bots signalés et bannis.</span>
+    </button>
+  </div>
+
+  <!-- NOUVEAU : BARRE DE BASCULE GROUPE DE DISCUSSION vs CANAL TELEGRAM -->
+  <div class="target-switch-bar">
+    <div class="target-switch-title">🔄 Choisis si tu signales un GROUPE ou un CANAL (Transforme automatiquement tous les mots du texte) :</div>
+    <div class="target-switch-pills">
+      <button type="button" class="ttype-pill" data-group="ttype" data-val="group" onclick="setMode('ttype', 'group')">👥 C'est un GROUPE (private Telegram group)</button>
+      <button type="button" class="ttype-pill" data-group="ttype" data-val="channel" onclick="setMode('ttype', 'channel')">📢 C'est un CANAL (Telegram channel)</button>
+    </div>
+  </div>
+
+  <!-- SOUS-OPTIONS ONGLET 1 : PORNOGRAPHIE ILLÉGALE & FEMMES À LEUR INSU (OPTIONS A, B, C — 100% UNIVERSELLES) -->
+  <div class="sub-options sub-porn-box porn-sub">
+    <div class="sub-options-title">🔞 Pornographie Illégale, Femmes à leur insu &amp; Faux VIP — Choisis entre Option A, B, C ou D :</div>
+    <div class="sub-grid-4">
+      <button type="button" class="sub-label" data-group="pmode" data-val="content" onclick="setMode('pmode', 'content')">
+        <strong>📸 Option A : Contenu (Vidéos &amp; Photos de femmes à leur insu)</strong>
+        <span>Quand ça partage ou bombarde des vidéos et photos intimes de femmes à leur insu (que le contenu reste affiché ou qu'ils ferment/suppriment juste après).</span>
+      </button>
+      <button type="button" class="sub-label" data-group="pmode" data-val="vip" onclick="setMode('pmode', 'vip')">
+        <strong>💸 Option B : Avec un VIP dedans (Même avec une photo d'aperçu !)</strong>
+        <span>Quand ça fait la promotion d'un VIP (avec une photo suggestive, des tarifs ou des preuves de paiement) pour vendre du contenu pornographique illégal.</span>
+      </button>
+      <button type="button" class="sub-label" data-group="pmode" data-val="links" onclick="setMode('pmode', 'links')">
+        <strong>🔗 Option C : Où ça met des Liens directement (Portail Porno)</strong>
+        <span>Quand le canal ou groupe sert à poster des liens d'invitation ou obliger au partage pour accéder aux groupes pornographiques illégaux.</span>
+      </button>
+      <button type="button" class="sub-label" data-group="pmode" data-val="fakevip" onclick="setMode('pmode', 'fakevip')">
+        <strong>🎭 Option D : Faux VIP / Fake Créatrice (Usurpation &amp; Arnaque)</strong>
+        <span>Quand des escrocs se font passer pour une fille en volant les photos/vidéos de plusieurs femmes différentes pour vendre un faux VIP et arnaquer les gens.</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- SOUS-OPTIONS ONGLET 2 : CSAM / FEMMES ADOS MINEURES (OPTION A & OPTION B — 100% UNIVERSELLES) -->
+  <div class="sub-options sub-group-box">
+    <div class="sub-options-title">🎯 CSAM / Femmes Ados Mineures — Choisis entre l'Option A et l'Option B :</div>
+    <div class="sub-grid-2">
+      <button type="button" class="sub-label" data-group="gmode" data-val="orig" onclick="setMode('gmode', 'orig')">
+        <strong>⭐ Option A : Contenu (Partage de vidéos/photos — présentes ou supprimées vite)</strong>
+        <span>La formule originale qui marche aussi bien quand les médias y restent que quand les admins suppriment tout ou ferment le groupe juste après.</span>
+      </button>
+      <button type="button" class="sub-label" data-group="gmode" data-val="vip" onclick="setMode('gmode', 'vip')">
+        <strong>💸 Option B : Avec un VIP dedans (Vente VIP, photo d'aperçu ou preuves de paiement)</strong>
+        <span>La formule gagnante quand le groupe ou canal veut vendre un accès VIP (avec texte, preuve de paiement ou photo d'aperçu).</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- SOUS-OPTIONS ONGLET 3 : TOUR DE CONTRÔLE / QUE DES LIENS (SANS LE MOT VIP) -->
+  <div class="sub-options sub-linksonly-box">
+    <div class="sub-options-title">🔗 Tour de contrôle / Canal ou Groupe avec QUE des liens (SANS le mot « VIP ») :</div>
+    <div class="sub-grid-2">
+      <button type="button" class="sub-label" data-group="lmode" data-val="hub" onclick="setMode('lmode', 'hub')">
+        <strong>🏰 Option A : Tour de Contrôle / Canal ou Groupe qui partage les liens</strong>
+        <span>Même structure gagnante (sans le mot VIP) : demande de bannir ce canal/groupe principal AINSI QUE tous les groupes disponibles dans ses liens !</span>
+      </button>
+      <button type="button" class="sub-label" data-group="lmode" data-val="repeat" onclick="setMode('lmode', 'repeat')">
+        <strong>🔄 Option B : Canal de Secours / Récidive (« Peu importe si ça saute... »)</strong>
+        <span>Idéal pour un canal comme <code>PRL Échange / SLEW</code> créé exprès pour redonner de nouveaux liens chaque fois que leurs groupes sautent.</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- SOUS-OPTIONS ONGLET 6 : HACKING / PIRATAGE PAYANT (OPTION A & OPTION B) -->
+  <div class="sub-options sub-hack-box hack-sub">
+    <div class="sub-options-title">💻 Hacking / Piratage payant — Choisis entre l'Option A et l'Option B :</div>
+    <div class="sub-grid-2">
+      <button type="button" class="sub-label" data-group="hmode" data-val="accounts" onclick="setMode('hmode', 'accounts')">
+        <strong>🔓 Option A : Piratage de comptes (Instagram, Snapchat, réseaux)</strong>
+        <span>Quand le groupe/canal vend des accès illégaux à des comptes privés (messages, photos, My Eyes Only, tarifs, « preuves »).</span>
+      </button>
+      <button type="button" class="sub-label" data-group="hmode" data-val="tools" onclick="setMode('hmode', 'tools')">
+        <strong>🛠️ Option B : Outils de piratage, comptes volés ou arnaque cyber</strong>
+        <span>Quand le groupe/canal vend des logiciels espions, bases de données, comptes piratés ou arnaque des victimes via de faux services de hacking.</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- BARRE DES 3 VARIANTES (100% CLIQUABLES, COURTES ET RÉALISTES) -->
+  <div class="variant-bar">
+    <div class="variant-title">🔀 Choisis ta variante (A, B ou C — Textes courts de 4 lignes max pour ne jamais déclencher « Message too long / Start over ») :</div>
+    <div class="variant-pills">
+      <button type="button" class="var-pill" data-group="variant" data-val="1" onclick="setMode('variant', '1')">
+        ⭐ Variante A — Formule Gagnante Principale
+        <small>Ouverture classique (« Urgent Art. 16 DSA Notice ») — inchangée.</small>
+      </button>
+      <button type="button" class="var-pill" data-group="variant" data-val="2" onclick="setMode('variant', '2')">
+        🔥 Variante B — Ouverture Alternative (Fermeture / Aperçu)
+        <small>Débute par « EU DSA Illegal Content Notice » — évite l'effet copier-coller.</small>
+      </button>
+      <button type="button" class="var-pill" data-group="variant" data-val="3" onclick="setMode('variant', '3')">
+        ⚡ Variante C — Ouverture Formelle FR/UE (Récidive)
+        <small>Débute par « Formal DSA Report (France / EU Law) » — ton juridique neutre.</small>
+      </button>
+    </div>
+  </div>
+
+  <!-- VUE 1 À 4 : GÉNÉRATEUR DE SIGNALEMENT -->
+  <div class="generator-view">
+    <!-- COLONNE GAUCHE : CHAMPS ULTRA-SIMPLIFIÉS -->
+    <div class="panel">
+      <h2>
+        <span>1. Colle tes liens ici</span>
+        <button class="btn btn-outline" type="button" onclick="clearInputs()">Vider tout</button>
+      </h2>
+
+      <!-- Liens des publications t.me/c/... -->
+      <div class="form-group">
+        <label class="field-label" for="msgLinks">Lien(s) <code>https://t.me/c/...</code> des publications à signaler <span class="req-tag">Débloque DSA + Preuve</span></label>
+        <div class="hint">Colle 1, 2 ou 3 liens <code>https://t.me/c/...</code>. Le 1er lien s'affiche automatiquement à droite pour débloquer la Question 1 du DSA !</div>
+        <textarea id="msgLinks" placeholder="https://t.me/c/1987654321/45&#10;https://t.me/c/1987654321/46" oninput="updateOutputs()"></textarea>
+      </div>
+
+      <!-- Lien d'invitation t.me/+... optionnel -->
+      <div class="form-group">
+        <label class="field-label" for="inviteLink">Lien d'invitation <code>https://t.me/+...</code> (si affiché dans leur post, ex: lien SLEW) <span class="opt-tag">100% Optionnel</span></label>
+        <div class="hint">Si le canal partage un lien <code>https://t.me/+...</code> vers un sous-groupe, colle-le ici pour faire tomber le canal ET le sous-groupe ! (Sinon laisse vide).</div>
+        <input type="text" id="inviteLink" placeholder="Optionnel : https://t.me/+KP8FHFwONPsA3OTM9" oninput="updateOutputs()">
+      </div>
+
+      <!-- Bot (Affiché uniquement si Onglet 4 Bot est sélectionné) -->
+      <div class="form-group bot-only-field">
+        <label class="field-label" for="botHandle">Lien ou @ du Bot à signaler <span class="req-tag">Bot</span></label>
+        <input type="text" id="botHandle" placeholder="Ex: https://t.me/nom_du_bot ou @nom_du_bot" oninput="updateOutputs()">
+      </div>
+
+      <!-- Site Web / WebApp lié à Telegram (Affiché uniquement si Onglet 5 est sélectionné) -->
+      <div class="form-group webapp-only-field">
+        <label class="field-label" for="extSiteUrl">URL du site externe imitant Telegram <span class="req-tag">Site Web</span></label>
+        <div class="hint">Colle l'adresse du site (ex: <code>https://exemple.fr</code>) où les liens de posts sont impossibles à copier.</div>
+        <input type="text" id="extSiteUrl" placeholder="Ex: https://exemple.fr" oninput="updateOutputs()">
+      </div>
+
+      <div class="form-group webapp-only-field">
+        <label class="field-label" for="webappBotHandle">@ du Bot Telegram qui gère la connexion au site <span class="req-tag">Débloque DSA</span></label>
+        <div class="hint">Visible sur la fenêtre « Se connecter avec Telegram » ou dans <strong>Telegram → Confidentialité → Sites connectés</strong>.</div>
+        <input type="text" id="webappBotHandle" placeholder="Ex: https://t.me/nom_du_bot ou @nom_du_bot" oninput="updateOutputs()">
+      </div>
+
+      <!-- NOUVEAU v20 : MODULE ESCALADE / RÉCIDIVE (OPTIONNEL — NE TOUCHE PAS AUX FORMULES DE BASE SI DÉCOCHÉ) -->
+      <div class="escalation-box">
+        <div class="escalation-title">
+          <span>🚨 Escalade : Supprimer le groupe/canal entier (Optionnel)</span>
+          <span id="escActiveBadge" class="esc-active-badge">ACTIF</span>
+        </div>
+        <div class="esc-check-list">
+          <label class="esc-check-item">
+            <input type="checkbox" id="escPostBlocked" onchange="updateOutputs()">
+            <div>
+              <strong>🔁 Déjà bloqué en « Post was blocked », mais ils continuent</strong>
+              <span>Explique au modérateur que retirer 1 post n'a pas suffi et demande la fermeture complète du groupe/canal.</span>
+            </div>
+          </label>
+          <label class="esc-check-item">
+            <input type="checkbox" id="escReplacedBanned" onchange="updateOutputs()">
+            <div>
+              <strong>🏰 Récidive / Tour de contrôle (remplace d'anciens groupes bannis)</strong>
+              <span>Signale un contournement de sanction (ban evasion) après suppression de précédents groupes.</span>
+            </div>
+          </label>
+          <label class="esc-check-item">
+            <input type="checkbox" id="escAdminDedicated" onchange="updateOutputs()">
+            <div>
+              <strong>🎯 Tout l'espace est géré par les admins (pas un post isolé)</strong>
+              <span>Insiste sobrement sur le fait que l'intégralité du groupe/canal est dédiée à l'infraction.</span>
+            </div>
+          </label>
+        </div>
+
+        <div id="escPrevWrap" class="esc-prev-wrap">
+          <label class="field-label" for="prevBannedLinks" style="margin-bottom:4px;">
+            Ancien(s) lien(s) déjà supprimé(s) ou bloqué(s) <span class="opt-tag">Optionnel</span>
+          </label>
+          <div class="hint">Colle 1 ou 2 anciens liens <code>t.me/c/...</code> ou <code>t.me/+...</code> déjà sanctionnés par Telegram (ou laisse vide).</div>
+          <input type="text" id="prevBannedLinks" placeholder="Ex: https://t.me/c/123456789/12 ou https://t.me/+ancienLien" oninput="updateOutputs()">
+          <div style="margin-top:6px;">
+            <button class="btn btn-outline" type="button" style="padding:4px 9px; font-size:0.74rem;" onclick="fillFromBannedHistory()">📥 Récupérer mes derniers liens bannis du Suivi</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Guide spécial pour abattre un Canal comme PRL Échange / SLEW -->
+      <div class="guide-box">
+        <strong>💡 Comment faire tomber un canal comme <code>PRL Échange</code> (réseau SLEW) :</strong>
+        <p style="color:#cbd5e1; margin-top:3px;">
+          1) Clique en haut sur <strong>📢 C'est un CANAL (Telegram channel)</strong> et sur l'onglet <strong>🔗 3. Tour de Contrôle → Option B (Récidive)</strong>.<br>
+          2) Colle le lien <code>t.me/c/...</code> de son message où il écrit lui-même en anglais <em>« It doesn't matter if it gets deleted, you'll always be able to access our channels »</em> + le lien <code>t.me/c/...</code> du post qui donne le lien <code>SLEW</code>.<br>
+          3) À la fin du DSA, utilise le <strong>même Ticket ID</strong> sur ces 2 messages dans le canal !
+        </p>
+      </div>
+    </div>
+
+    <!-- COLONNE DROITE : ÉTAPES DE A À Z + LIENS ALIGNÉS & SÉPARÉS -->
+    <div class="panel">
+      <h2>
+        <span>2. Textes Courts &amp; Liens Alignés</span>
+        <button class="btn btn-purple" type="button" onclick="nextVariant()">🔀 Changer de variante (A → B → C)</button>
+      </h2>
+
+      <div class="active-mode-banner">
+        <span id="activeModeSummary">📍 Actif : 👥 Groupe • 🔞 Porno (Option A : Contenu) • ⭐ Variante A</span>
+        <span style="font-size:0.72rem; color:#93c5fd;">Mise à jour instantanée ✓</span>
+      </div>
+
+      <!-- ÉTAPE 1 : SIGNALEMENT MANUEL ULTRA-COURT SUR L'APP TELEGRAM -->
+      <div class="step-card">
+        <div class="step-header">
+          <span class="step-badge">Étape 1 (App Telegram)</span>
+          <span class="step-title">Signalement manuel dans Telegram (&lt;105 car.)</span>
+          <span id="charCountBadge" class="char-badge">~88 car.</span>
+          <button class="btn" type="button" onclick="copyCurrentManual(this)">📋 Copier (Court)</button>
+        </div>
+        <div class="hint">Clic droit sur le message dans Telegram → Signaler → Colle cette phrase courte :</div>
+
+        <!-- Boîte dynamique JS -->
+        <div id="outManual" class="output-box js-only-box">Illegal non-consensual pornography &amp; intimate videos of women shared without consent in this group.</div>
+
+        <!-- Fallbacks statiques -->
+        <div class="output-box css-fallback-text txt-porn">Illegal non-consensual pornography &amp; intimate videos of women shared without consent in this group.</div>
+        <div class="output-box css-fallback-text txt-group">Illegal pornography involving mostly underage teenage girls (CSAM) shared in this private group.</div>
+        <div class="output-box css-fallback-text txt-linksonly">Central link directory redirecting users to private groups sharing underage teenage CSAM—ban all.</div>
+        <div class="output-box css-fallback-text txt-bot">CSAM Payment Bot used to sell underage sexual abuse media and scam users.</div>
+      </div>
+
+      <!-- ÉTAPE 2 : FORMULAIRE DSA (telegram.org/dsa-report) -->
+      <div class="step-card">
+        <div class="step-header">
+          <span class="step-badge">Étape 2 (Site DSA)</span>
+          <span class="step-title">Formulaire DSA (<code>telegram.org/dsa-report</code>)</span>
+          <span id="dsaCharBadge" class="char-badge">~340 car. (Court &amp; Sûr)</span>
+          <button class="btn" type="button" onclick="copyCurrentDSA(this)">📋 Copier l'explication DSA</button>
+        </div>
+
+        <!-- QUESTION 1 : LIEN POUR DÉBLOQUER LE SITE DSA -->
+        <div class="hint" style="background:#111827; padding:8px 10px; border-radius:7px; border:1px solid #1f2937; margin-bottom:8px;">
+          <strong>1) Question 1 (Lien pour débloquer le site DSA) :</strong><br>
+          <code id="dsaPublicPreview" style="color:#93c5fd; font-weight:700; word-break:break-all;">(Colle ton lien https://t.me/c/... à gauche)</code>
+          <button class="btn btn-outline" style="padding:3px 9px; font-size:0.74rem; margin-left:6px;" type="button" onclick="copyText('dsaPublicPreview', this)">📋 Copier ce lien</button>
+        </div>
+
+        <div class="hint">
+          <strong>2) Question 2 (Catégorie DSA) :</strong> <span id="dsaCategoryHint" style="color:#f9a8d4; font-weight:700;">Distribution of non-consensual sexual imagery (ou Other illegal sexual content)</span><br>
+          <strong>3) Question 3 (Explication courte en 4 lignes — <span id="activeVariantLabel" style="color:#6ee7b7; font-weight:700;">⭐ Variante A — La Formule Gagnante Pure</span>) :</strong>
+        </div>
+
+        <!-- Boîte dynamique JS -->
+        <div id="outDSA" class="output-box js-only-box"></div>
+
+        <!-- Fallbacks statiques -->
+        <div class="output-box css-fallback-text txt-porn">Urgent Art. 16 DSA Notice: This private Telegram group distributes illegal pornography and intimate videos/photos of women shared without their consent.
+Direct links to the reported illegal publications: [LIENS t.me/c/... ICI].
+To avoid being banned automatically, the administrators flood the chat with non-consensual recordings and delete posts or lock the chat shortly after uploading.
+Requesting the immediate termination of this group and the permanent suspension of its administrator accounts under EU Directive 2024/1385 and Telegram ToS.</div>
+
+        <div class="output-box css-fallback-text txt-group">Urgent Art. 16 DSA Notice: This private Telegram group distributes illegal pornography involving mostly underage teenagers (CSAM).
+Direct links to the reported illegal publications: [LIENS t.me/c/... ICI].
+To avoid being banned automatically, the administrators delete the videos shortly after uploading them to evade moderation.
+Requesting the immediate termination of this group and the permanent suspension of its administrator accounts under EU Directive 2011/93/EU and Telegram ToS.</div>
+
+        <div class="output-box css-fallback-text txt-linksonly">Urgent Art. 16 DSA Notice: This Telegram channel is used as a central link directory to distribute illegal pornography involving mostly underage teenagers (CSAM).
+Direct links to the directory messages sharing the illegal group links: [LIENS t.me/c/... ICI].
+To avoid being banned automatically, the administrators only post redirect links here while sharing the illegal underage videos inside the linked sub-groups.
+Requesting the immediate termination of this main channel, all sub-groups available in its links, and its administrator accounts.</div>
+
+        <div class="output-box css-fallback-text txt-bot">Urgent Art. 16 DSA Notice: Bot @[NOM_DU_BOT] is used to manage, sell, and distribute illegal pornography involving mostly underage teenagers (CSAM) and scam users.
+Direct links to the illegal publications and bot promotions: [LIENS t.me/c/... ICI].
+The operators hide behind anonymous accounts and use this bot to process payments and evade bans.
+Requesting the immediate termination of @[NOM_DU_BOT], all connected private groups, and the owner account behind this bot.</div>
+
+        <!-- QUESTION 4 : LES DEUX BLOCS DE LIENS OFFICIELS SÉPARÉS ET ALIGNÉS (UN LIEN PAR LIGNE !) -->
+        <div class="hint" style="margin-top: 12px; font-weight: 700; color: #f8fafc;">
+          4) Question « Please explain why this content is illegal under EU law » : Choisis et copie l'un des 2 blocs ci-dessous (alignés 1 par ligne) :
+        </div>
+
+        <div class="law-grid-2">
+          <!-- BLOC 1 : PORNOGRAPHIE ILLÉGALE & FEMMES À LEUR INSU (UE + FRANCE — 7 LIENS ALIGNÉS) -->
+          <div class="law-box pink-box">
+            <div class="law-box-header">
+              <span class="law-box-title">🔞 Bloc A : Porno Illégale &amp; Femmes à leur insu (UE + FR)</span>
+              <button class="btn btn-pink" style="padding:4px 10px; font-size:0.74rem;" type="button" onclick="copyText('lawsPornAligned', this)">📋 Copier (Alignés)</button>
+            </div>
+            <div id="lawsPornAligned" class="law-multiline">https://eur-lex.europa.eu/eli/dir/2024/1385/oj
+https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033207318
+https://eur-lex.europa.eu/eli/reg/2022/2065/oj
+https://telegram.org/tos/eu-dsa</div>
+            <div class="law-legend">
+              1. Directive UE 2024/1385 (Images intimes sans consentement)<br>
+              2. Code pénal FR Art. 226-2-1 (Diffusion d'images sexuelles à l'insu)<br>
+              3. Règlement UE 2022/2065 (DSA) • 4. Conditions DSA Telegram (4 liens propres, zéro effet spam)
+            </div>
+          </div>
+
+          <!-- BLOC 2 : CSAM & EXPLOITATION DE MINEURES (UE + FRANCE — 7 LIENS ALIGNÉS) -->
+          <div class="law-box blue-box">
+            <div class="law-box-header">
+              <span class="law-box-title">🛡️ Bloc B : CSAM / Femmes Ados Mineures (UE + FR)</span>
+              <button class="btn" style="padding:4px 10px; font-size:0.74rem;" type="button" onclick="copyText('lawsCsamAligned', this)">📋 Copier (Alignés)</button>
+            </div>
+            <div id="lawsCsamAligned" class="law-multiline">https://eur-lex.europa.eu/eli/dir/2011/93/oj
+https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043409170
+https://eur-lex.europa.eu/eli/reg/2022/2065/oj
+https://telegram.org/tos/eu-dsa</div>
+            <div class="law-legend">
+              1. Directive UE 2011/93/EU (Protection des mineurs / CSAM)<br>
+              2. Code pénal FR Art. 227-23 (Diffusion/détention CSAM en France)<br>
+              3. Règlement UE 2022/2065 (DSA) • 4. Conditions DSA Telegram (4 liens propres, zéro effet spam)
+            </div>
+          </div>
+        </div>
+
+        <!-- BLOC 3 : FAUX VIP / FAKE CRÉATRICE (USURPATION D'IDENTITÉ + ESCROQUERIE + IMAGES VOLÉES) -->
+        <div class="law-box amber-box" style="margin-top: 10px;">
+          <div class="law-box-header">
+            <span class="law-box-title">🎭 Bloc C : Faux VIP / Fake Créatrice (Usurpation d'identité &amp; Escroquerie — FR + UE)</span>
+            <button class="btn btn-amber" style="padding:4px 10px; font-size:0.74rem;" type="button" onclick="copyText('lawsFakeVipAligned', this)">📋 Copier (Alignés)</button>
+          </div>
+          <div id="lawsFakeVipAligned" class="law-multiline">https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042193593
+https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006418192
+https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033207318
+https://eur-lex.europa.eu/eli/reg/2022/2065/oj
+https://telegram.org/tos/eu-dsa</div>
+          <div class="law-legend">
+            1. Code pénal FR Art. 226-4-1 (Usurpation d'identité) • 2. Art. 313-1 (Escroquerie)<br>
+            3. Art. 226-2-1 (Images intimes sans consentement) • 4. DSA • 5. Telegram ToS
+          </div>
+        </div>
+
+        <!-- BLOC 4 : HACKING / PIRATAGE INFORMATIQUE (UE + FRANCE + TELEGRAM — 5 LIENS ALIGNÉS) -->
+        <div class="law-box red-box" style="margin-top: 10px;">
+          <div class="law-box-header">
+            <span class="law-box-title">💻 Bloc D : Hacking / Piratage payant &amp; Cybercriminalité (UE + FR)</span>
+            <button class="btn" style="background:#ef4444; padding:4px 10px; font-size:0.74rem;" type="button" onclick="copyText('lawsHackAligned', this)">📋 Copier (Alignés)</button>
+          </div>
+          <div id="lawsHackAligned" class="law-multiline">https://eur-lex.europa.eu/eli/dir/2013/40/oj
+https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006149839
+https://eur-lex.europa.eu/eli/reg/2022/2065/oj
+https://telegram.org/tos/eu-dsa
+https://telegram.org/tos</div>
+          <div class="law-legend">
+            1. Directive UE 2013/40/UE (Attaques contre les systèmes d'information) • 2. Code pénal FR Art. 323-1 à 323-8 (Piratage informatique)<br>
+            3. Règlement UE 2022/2065 (DSA) • 4-5. Conditions DSA &amp; ToS de Telegram
+          </div>
+        </div>
+
+        <!-- RAPPEL CONTRE LE BUG START OVER -->
+        <div class="warn-box">
+          ⚠️ <strong>Rappel anti « Start over » :</strong> Colle les 4 à 5 liens ci-dessus à la question <em>« Please explain why this content is illegal... »</em>. Puis, à la question suivante <em>« Please attach documentation... »</em>, clique toujours sur le bouton <strong>🔘 Proceed without documentation</strong> sans rien écrire dans la barre !
+        </div>
+
+        <!-- QUESTION 5 : TES 5 INFOS PERSONNELLES & SIGNATURES EN 1 CLIC -->
+        <div class="hint" style="margin-top: 12px; font-weight: 700; color: #93c5fd;">
+          5) Questions suivantes : Tes coordonnées &amp; Signatures électroniques (Copie en 1 clic) :
+        </div>
+        <div class="personal-grid">
+          <div class="personal-card highlight-card">
+            <div>
+              <span class="personal-info-lbl">Adresse e-mail :</span>
+              <span class="personal-info-val">laulaulareineee@gmail.com</span>
+            </div>
+            <button class="btn btn-success" style="padding:5px 10px; font-size:0.75rem;" type="button" onclick="copyRaw('laulaulareineee@gmail.com', this)">📋 Copier</button>
+          </div>
+          <div class="personal-card highlight-card">
+            <div>
+              <span class="personal-info-lbl">Signature électronique :</span>
+              <span class="personal-info-val">laulauuu</span>
+            </div>
+            <button class="btn btn-success" style="padding:5px 10px; font-size:0.75rem;" type="button" onclick="copyRaw('laulauuu', this)">📋 Copier</button>
+          </div>
+          <div class="personal-card">
+            <div>
+              <span class="personal-info-lbl">Nom complet :</span>
+              <span class="personal-info-val">Laura Cardon</span>
+            </div>
+            <button class="btn" style="padding:5px 10px; font-size:0.75rem;" type="button" onclick="copyRaw('Laura Cardon', this)">📋 Copier</button>
+          </div>
+          <div class="personal-card">
+            <div>
+              <span class="personal-info-lbl">Adresse personnelle :</span>
+              <span class="personal-info-val">France Paris</span>
+            </div>
+            <button class="btn" style="padding:5px 10px; font-size:0.75rem;" type="button" onclick="copyRaw('France Paris', this)">📋 Copier</button>
+          </div>
+          <div class="personal-card">
+            <div>
+              <span class="personal-info-lbl">Numéro de téléphone :</span>
+              <span class="personal-info-val">+33 679 158 543</span>
+            </div>
+            <button class="btn" style="padding:5px 10px; font-size:0.75rem;" type="button" onclick="copyRaw('+33 679 158 543', this)">📋 Copier</button>
+          </div>
+        </div>
+
+        <!-- Rappel Ticket ID -->
+        <div class="hint ticket-id-reminder" style="margin-top: 10px; color: #6ee7b7;">
+          6) <strong>Ticket ID final :</strong> Copie le Ticket ID donné à la fin du formulaire DSA et utilise-le pour signaler toutes les publications correspondantes dans le groupe ou le canal !
+        </div>
+        <div class="no-ticket-banner bot-no-ticket-box">
+          ✅ Pas de Ticket ID à la fin lorsque tu signales un Bot directement : dès que tu signes et valides, c'est envoyé !
+        </div>
+      </div>
+
+      <!-- ÉTAPE 3 : SIGNALEMENT PAR E-MAIL DIRECT À TELEGRAM -->
+      <div class="step-card" style="border-color: rgba(245, 158, 11, 0.45);">
+        <div class="step-header">
+          <span class="step-badge email-badge">Étape 3 (E-mail Direct Telegram)</span>
+          <span class="step-title">Envoyer un mail à <code>abuse@telegram.org</code> &amp; <code>stopCA@telegram.org</code></span>
+          <a id="mailtoBtn" href="mailto:abuse@telegram.org,stopCA@telegram.org" class="btn btn-amber">✉️ Ouvrir dans mon Mail</a>
+        </div>
+        <div class="law-links" style="margin-bottom:8px;">
+          <div class="law-item">
+            <span>Destinataires : <code>abuse@telegram.org, stopCA@telegram.org</code></span>
+            <button class="btn btn-outline" style="padding:3px 9px; font-size:0.74rem;" type="button" onclick="copyRaw('abuse@telegram.org, stopCA@telegram.org', this)">📋 Copier les 2 adresses</button>
+          </div>
+          <div class="law-item">
+            <span><strong>Objet du mail (Subject) :</strong> <code id="outEmailSubject">URGENT Illegal Content Report — Telegram</code></span>
+            <button class="btn" style="padding:3px 9px; font-size:0.74rem;" type="button" onclick="copyText('outEmailSubject', this)">📋 Copier l'Objet</button>
+          </div>
+        </div>
+
+        <div class="step-header" style="margin-top:6px;">
+          <span class="hint" style="margin:0; font-weight:700; color:#fde68a;">Texte du mail prêt à coller :</span>
+          <button class="btn" type="button" onclick="copyText('outEmailBody', this)">📋 Copier le corps du mail</button>
+        </div>
+        <div id="outEmailBody" class="output-box"></div>
+      </div>
+
+      <!-- ÉTAPE 4 : TOUS LES SITES PARTENAIRES ASSOCIÉS À TELEGRAM (SANS VPN) -->
+      <div class="step-card">
+        <div class="step-header">
+          <span class="step-badge">Étape 4 (5 Portails Partenaires)</span>
+          <span class="step-title">Sites prioritaires reliés directement à Telegram (Sans VPN)</span>
+          <button class="btn" type="button" onclick="copyText('outExternal', this)">📋 Copier (EN)</button>
+          <button class="btn btn-outline" type="button" onclick="copyText('outExternalFR', this)">📋 Copier (FR)</button>
+        </div>
+        <div class="ext-links">
+          <a class="ext-link" href="https://meldpunt.offlimits.nl/en" target="_blank" rel="noopener">🔗 1. Stichting Offlimits (Pays-Bas / UE)</a>
+          <a class="ext-link" href="https://report.iwf.org.uk/fr/" target="_blank" rel="noopener">🔗 2. Portail IWF (International)</a>
+          <a class="ext-link" href="https://www.pointdecontact.net" target="_blank" rel="noopener">🔗 3. Point de Contact (France)</a>
+          <a class="ext-link" href="https://report.cybertip.org" target="_blank" rel="noopener">🔗 4. NCMEC CyberTipline (USA / Mondial)</a>
+          <a class="ext-link" href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">🔗 5. PHAROS (Portail Officiel FR)</a>
+          <a class="ext-link" href="https://abuse.cloudflare.com/" target="_blank" rel="noopener">☁️ 6. Cloudflare Abuse (Sites Web)</a>
+          <a class="ext-link" href="https://who.is/" target="_blank" rel="noopener">🔎 7. WHOIS / Hébergeur du site</a>
+        </div>
+        <div id="outExternal" class="output-box"></div>
+        <div id="outExternalFR" class="output-box" style="display:none;"></div>
+      </div>
+
+      <!-- BARRE DE VALIDATION -->
+      <div class="finish-bar">
+        <div>
+          <strong style="display:block; font-size:0.9rem;">Signalement terminé ? Enregistre-le dans ton Suivi &amp; lance les 4h !</strong>
+          <span style="font-size:0.76rem; color:var(--muted);">Ajoute automatiquement cette cible dans l'onglet « 📊 5. Suivi &amp; Bannis » et lance le compte à rebours.</span>
+        </div>
+        <button class="btn btn-success" type="button" onclick="completeAndLogReport()">✅ Signalement effectué (Sauvegarder + 4h)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- VUE 5 : ONGLET HISTORIQUE & SUIVI DES CIBLES BANNIES -->
+  <div class="history-view">
+    <div class="panel">
+      <h2>
+        <span>📊 Suivi de tes Signalements &amp; Cibles Bannies</span>
+        <div style="display:flex; gap:8px;">
+          <button class="btn" type="button" onclick="addManualHistoryPrompt()">➕ Ajouter une cible manuellement</button>
+          <button class="btn btn-outline" type="button" onclick="clearHistory()">🗑️ Tout effacer</button>
+        </div>
+      </h2>
+
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-val" id="statTotal">0</div>
+          <div class="stat-lbl">Signalements effectués</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val" id="statBanned" style="color:var(--success);">0</div>
+          <div class="stat-lbl">✅ Groupes / Canaux / Bots Bannis</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val" id="statPending" style="color:var(--warning);">0</div>
+          <div class="stat-lbl">⏳ En attente de vérification</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val" id="statRate" style="color:#93c5fd;">0%</div>
+          <div class="stat-lbl">Taux d'efficacité confirmé</div>
+        </div>
+      </div>
+
+      <div id="historyList"></div>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast">Copié dans le presse-papiers !</div>
+
+<script>
+  document.body.classList.add("js-active");
+
+  var COOLDOWN_MS = 4 * 60 * 60 * 1000;
+  var timerInterval = null;
+  var memoryCooldownEnd = null;
+  var memoryHistory = [];
+
+  function safeGetCooldown() {
+    try {
+      var val = window.localStorage.getItem("dsa_next_allowed_time");
+      if (val) return parseInt(val, 10);
+    } catch (e) {}
+    return memoryCooldownEnd;
+  }
+
+  function safeSetCooldown(ts) {
+    memoryCooldownEnd = ts;
+    try {
+      window.localStorage.setItem("dsa_next_allowed_time", String(ts));
+    } catch (e) {}
+  }
+
+  function safeClearCooldown() {
+    memoryCooldownEnd = null;
+    try {
+      window.localStorage.removeItem("dsa_next_allowed_time");
+    } catch (e) {}
+  }
+
+  function getHistoryList() {
+    try {
+      var raw = window.localStorage.getItem("dsa_report_history_v6");
+      if (raw) return JSON.parse(raw);
+    } catch (e) {}
+    return memoryHistory;
+  }
+
+  function saveHistoryList(list) {
+    memoryHistory = list;
+    try {
+      window.localStorage.setItem("dsa_report_history_v6", JSON.stringify(list));
+    } catch (e) {}
+    updateHistoryBadges(list);
+  }
+
+  // v23 : État JS centralisé (100% indépendant des radios cachés et du CSS ~)
+  var DSA_STATE = {
+    scen: "porn",
+    ttype: "group",
+    pmode: "content",
+    gmode: "orig",
+    lmode: "hub",
+    hmode: "accounts",
+    variant: 1
+  };
+
+  function syncUI() {
+    // 1. Mettre à jour les classes .is-active sur tous les boutons data-group
+    var btns = document.querySelectorAll("button[data-group]");
+    for (var i = 0; i < btns.length; i++) {
+      var b = btns[i];
+      var g = b.getAttribute("data-group");
+      var v = b.getAttribute("data-val");
+      var active = String(DSA_STATE[g]) === String(v);
+      if (active) {
+        b.classList.add("is-active");
+        b.setAttribute("aria-pressed", "true");
+      } else {
+        b.classList.remove("is-active");
+        b.setAttribute("aria-pressed", "false");
+      }
+    }
+
+    var scen = DSA_STATE.scen;
+
+    // 2. Afficher / masquer les barres et sous-options
+    var tbar = document.querySelector(".target-switch-bar");
+    if (tbar) {
+      if (scen === "history" || scen === "bot" || scen === "webapp") tbar.classList.add("is-hidden");
+      else tbar.classList.remove("is-hidden");
+    }
+
+    var vbar = document.querySelector(".variant-bar");
+    if (vbar) {
+      if (scen === "history") vbar.classList.add("is-hidden");
+      else vbar.classList.remove("is-hidden");
+    }
+
+    var subPorn = document.querySelector(".sub-porn-box");
+    var subGroup = document.querySelector(".sub-group-box");
+    var subLinks = document.querySelector(".sub-linksonly-box");
+    if (subPorn) subPorn.classList.toggle("is-visible", scen === "porn");
+    if (subGroup) subGroup.classList.toggle("is-visible", scen === "group");
+    if (subLinks) subLinks.classList.toggle("is-visible", scen === "linksonly");
+    var subHack = document.querySelector(".sub-hack-box");
+    if (subHack) subHack.classList.toggle("is-visible", scen === "hack");
+
+    var genView = document.querySelector(".generator-view");
+    var histView = document.querySelector(".history-view");
+    if (genView) genView.classList.toggle("is-hidden", scen === "history");
+    if (histView) histView.classList.toggle("is-visible", scen === "history");
+
+    var botFields = document.querySelectorAll(".bot-only-field");
+    for (var j = 0; j < botFields.length; j++) {
+      botFields[j].classList.toggle("is-visible", scen === "bot");
+    }
+    var webappFields = document.querySelectorAll(".webapp-only-field");
+    for (var w = 0; w < webappFields.length; w++) {
+      webappFields[w].classList.toggle("is-visible", scen === "webapp");
+    }
+    var noTicketBoxes = document.querySelectorAll(".bot-no-ticket-box");
+    for (var n = 0; n < noTicketBoxes.length; n++) {
+      noTicketBoxes[n].classList.toggle("is-visible", scen === "bot");
+    }
+    var ticketRem = document.querySelector(".ticket-id-reminder");
+    if (ticketRem) ticketRem.classList.toggle("is-hidden", scen === "bot");
+
+    // 3. Mettre en surbrillance les cases d'escalade cochées
+    var escIds = ["escPostBlocked", "escReplacedBanned", "escAdminDedicated"];
+    for (var k = 0; k < escIds.length; k++) {
+      var cb = document.getElementById(escIds[k]);
+      if (cb && cb.parentElement) {
+        cb.parentElement.classList.toggle("is-active", !!cb.checked);
+      }
+    }
+  }
+
+  function setMode(group, val) {
+    if (group === "variant") {
+      DSA_STATE.variant = parseInt(val, 10) || 1;
+    } else {
+      DSA_STATE[group] = val;
+    }
+    syncUI();
+    if (DSA_STATE.scen === "history") {
+      renderHistory();
+    } else {
+      updateOutputs(true);
+    }
+  }
+
+  function getSelectedScenario() { return DSA_STATE.scen; }
+  function getSelectedTargetType() { return DSA_STATE.ttype; }
+  function getSelectedPornMode() { return DSA_STATE.pmode; }
+  function getSelectedGroupMode() { return DSA_STATE.gmode; }
+  function getSelectedLinksMode() { return DSA_STATE.lmode; }
+  function getSelectedHackMode() { return DSA_STATE.hmode; }
+  function getSelectedVariant() { return DSA_STATE.variant; }
+
+  function nextVariant() {
+    var next = (DSA_STATE.variant % 3) + 1;
+    setMode("variant", next);
+    var letters = {1: "A", 2: "B", 3: "C"};
+    showToast("🔀 Variante " + letters[next] + " sélectionnée !");
+  }
+
+  function parseLinks(raw) {
+    if (!raw || !raw.trim()) return [];
+    return raw.trim().split(/[\s,]+/).filter(Boolean);
+  }
+
+  function updateOutputs(shouldFlash) {
+    var currentScenario = getSelectedScenario();
+    if (currentScenario === "history") {
+      renderHistory();
+      return;
+    }
+    var tType = getSelectedTargetType(); // "group" ou "channel"
+    var isChan = (tType === "channel");
+
+    var pMode = getSelectedPornMode();
+    var gMode = getSelectedGroupMode();
+    var lMode = getSelectedLinksMode();
+    var hMode = getSelectedHackMode();
+    var v = getSelectedVariant();
+
+    var variantNames = {
+      1: "⭐ Variante A — La Formule Gagnante Pure",
+      2: "🔥 Variante B — Spéciale Photo d'Aperçu / Fermeture",
+      3: "⚡ Variante C — Formule Récidive & Contournement"
+    };
+    var vLabel = document.getElementById("activeVariantLabel");
+    if (vLabel) vLabel.textContent = variantNames[v];
+
+    var catHint = document.getElementById("dsaCategoryHint");
+    if (catHint) {
+      if (currentScenario === "hack") {
+        catHint.textContent = "Illegal goods or services / Cybercrime (ou Fraud / Scam — utiliser Bloc D)";
+        catHint.style.color = "#fca5a5";
+      } else if (currentScenario === "webapp") {
+        catHint.textContent = "Distribution of non-consensual sexual imagery / Illegal goods or services (utiliser Bloc A — + Cloudflare/PHAROS pour le site)";
+        catHint.style.color = "#38bdf8";
+      } else if (currentScenario === "porn" && pMode === "fakevip") {
+        catHint.textContent = "Fraud / Scam & Impersonation (ou Distribution of non-consensual sexual imagery — utiliser Bloc C)";
+        catHint.style.color = "#fcd34d";
+      } else if (currentScenario === "porn") {
+        catHint.textContent = "Distribution of non-consensual sexual imagery (ou Other illegal sexual content — utiliser Bloc A)";
+        catHint.style.color = "#f9a8d4";
+      } else {
+        catHint.textContent = "Child abuse (Child Sexual Abuse Material — CSAM — utiliser Bloc B)";
+        catHint.style.color = "#6ee7b7";
+      }
+    }
+
+    var rawMsgLinks = document.getElementById("msgLinks").value;
+    var linksArray = parseLinks(rawMsgLinks);
+    var hasMsgLinks = linksArray.length > 0;
+    var firstMsgLink = hasMsgLinks ? linksArray[0] : "";
+    var linksFormatted = hasMsgLinks ? linksArray.join(" , ") : "[LIENS t.me/c/... ICI]";
+
+    var inviteLink = document.getElementById("inviteLink").value.trim();
+    var botHandle = document.getElementById("botHandle").value.trim();
+
+    var extSiteUrl = document.getElementById("extSiteUrl") ? document.getElementById("extSiteUrl").value.trim() : "";
+    var webappBotHandle = document.getElementById("webappBotHandle") ? document.getElementById("webappBotHandle").value.trim() : "";
+
+    var effectiveDsaUnlockLink = "";
+    if (currentScenario === "bot") {
+      effectiveDsaUnlockLink = botHandle || firstMsgLink || "(Mets le lien du @bot à gauche)";
+    } else if (currentScenario === "webapp") {
+      var normalizedBot = webappBotHandle ? (webappBotHandle.indexOf("http") === 0 ? webappBotHandle : "https://t.me/" + webappBotHandle.replace(/^@/, "")) : "";
+      effectiveDsaUnlockLink = normalizedBot || firstMsgLink || "(Mets le @ du bot de connexion ou le lien t.me/c/... du groupe relais)";
+    } else {
+      effectiveDsaUnlockLink = firstMsgLink || "(Colle ton lien https://t.me/c/... dans la 1ère case à gauche)";
+    }
+    document.getElementById("dsaPublicPreview").textContent = effectiveDsaUnlockLink;
+
+    // Adaptation automatique des mots entre GROUPE et CANAL
+    var targetFull = isChan ? "Telegram channel" : "private Telegram group";
+    var targetShort = isChan ? "channel" : "group";
+    var targetFR = isChan ? "Canal Telegram" : "Groupe privé Telegram";
+
+    var invitePart = inviteLink ? " (and linked chat " + inviteLink + ")" : "";
+
+    var manualText = "";
+    var dsaText = "";
+    var emailSubject = "";
+    var emailBody = "";
+    var extEN = "";
+    var extFR = "";
+
+    // =========================================================================
+    // ONGLET 1 : PORNOGRAPHIE ILLÉGALE & FEMMES À LEUR INSU (100% UNIVERSEL, ZÉRO NOM PARASITE, 4 LIGNES COURTES)
+    // =========================================================================
+    if (currentScenario === "porn") {
+      emailSubject = "URGENT Non-Consensual Pornography Report — " + (isChan ? "Telegram Channel" : "Telegram Group");
+
+      if (pMode === "content") {
+        // OPTION A : CONTENU (Vidéos et photos intimes de femmes à leur insu)
+        if (v === 1) {
+          manualText = "Illegal non-consensual pornography & intimate videos of women shared without consent in this " + targetShort + ".";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " distributes illegal pornography and intimate videos and photos of women recorded or shared without their knowledge and consent.",
+            "Direct links to the reported illegal publications: " + linksFormatted + ".",
+            "To avoid being banned automatically, the administrators flood this " + targetShort + " with non-consensual sexual recordings and delete posts or lock the chat shortly after uploading.",
+            "Requesting the immediate termination of this " + targetShort + " and the permanent suspension of its administrator accounts under EU Directive (EU) 2024/1385 and Telegram ToS."
+          ].join("\n");
+        } else if (v === 2) {
+          manualText = "This " + targetShort + " actively shares non-consensual sexual videos and photos of women without consent.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: Illegal pornographic content and non-consensual sexual videos of women (shared without their consent) are distributed in this " + targetFull + invitePart + ".",
+            "Direct links to the reported illegal publications inside this " + targetShort + ": " + linksFormatted + ".",
+            "Whether the administrators leave these explicit videos visible or delete them between timed openings to evade moderation, this directly violates EU Directive (EU) 2024/1385 and GDPR.",
+            "Requesting the immediate closure of this " + targetShort + " and the permanent suspension of its creator and administrator accounts."
+          ].join("\n");
+        } else {
+          manualText = "Repeat-offender " + targetShort + " sharing illegal pornography & videos of women filmed without consent.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " is used to broadcast and share illegal pornography and intimate photos/videos of women without their consent.",
+            "Direct links to the reported publications: " + linksFormatted + ".",
+            "After Telegram banned their previous chats for illegal pornography, the operators use this " + targetShort + " to continue sharing non-consensual sexual media of women while purging older posts.",
+            "Requesting the immediate termination of this " + targetShort + " and the permanent suspension of its administrator accounts under Telegram ToS (https://telegram.org/tos/eu-dsa)."
+          ].join("\n");
+        }
+      }
+      else if (pMode === "vip") {
+        // OPTION B : AVEC UN VIP DEDANS (Même avec photo suggestive / d'aperçu ou preuves de paiement — 100% universel !)
+        if (v === 1) {
+          manualText = "VIP storefront " + targetShort + " selling illegal non-consensual pornography of women via promos & previews.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " is used as a commercial VIP storefront to sell and distribute illegal pornography and non-consensual intimate videos of women shared without their consent.",
+            "Direct links to the VIP sales messages, preview posts, and payment proofs: " + linksFormatted + ".",
+            "To avoid being banned automatically, the administrators use this " + targetShort + " to post VIP promotions and payment proofs while selling illegal non-consensual pornographic videos of women to buyers.",
+            "Requesting the immediate termination of this " + targetShort + " and the permanent suspension of its administrator accounts under EU Directive (EU) 2024/1385 and Telegram ToS."
+          ].join("\n");
+        } else if (v === 2) {
+          manualText = "Commercial VIP " + targetShort + " using suggestive bait photos to sell non-consensual pornography of women.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " operates as a commercial VIP storefront selling access to illegal non-consensual pornography and intimate recordings of women.",
+            "Direct links to the VIP promotional posts and preview images in this " + targetShort + ": " + linksFormatted + ".",
+            "To bypass automated image filters, the administrators attach suggestive or semi-clothed teaser photos to their VIP ads while selling full non-consensual pornographic archives and deleting explicit previews.",
+            "Requesting the immediate termination of this entire " + targetShort + ", its linked VIP channels, and the permanent suspension of its administrator accounts."
+          ].join("\n");
+        } else {
+          manualText = "Commercial " + targetShort + " posting VIP promos & payment proofs to sell illegal non-consensual pornography.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " is used as a commercial VIP storefront to sell and distribute illegal non-consensual pornography of women recorded or shared without their consent.",
+            "Direct links to the VIP offers, preview posts, and payment proofs: " + linksFormatted + ".",
+            "After Telegram banned their previous VIP chats, the operator uses this " + targetShort + " to post VIP promotions and teaser images redirecting buyers to paid non-consensual pornographic content.",
+            "Requesting the immediate termination of this " + targetShort + " and the permanent suspension of its creator and administrator accounts."
+          ].join("\n");
+        }
+      }
+      else if (pMode === "links") {
+        // OPTION C : OÙ ÇA MET DES LIENS DIRECTEMENT (Portail de liens porno / partage)
+        if (v === 1) {
+          manualText = "Central link directory " + targetShort + " redirecting users to groups sharing illegal non-consensual pornography.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " is used as a central link directory to distribute illegal pornography and non-consensual intimate videos of women shared without their consent.",
+            "Direct links to the messages sharing the illegal invite links inside this " + targetShort + ": " + linksFormatted + ".",
+            "To avoid being banned automatically, the administrators only post redirect links and sharing prompts here while distributing the illegal non-consensual pornographic videos inside the linked chats.",
+            "Requesting the immediate termination of this " + targetShort + ", all sub-groups available through its links, and the permanent suspension of its administrator accounts."
+          ].join("\n");
+        } else if (v === 2) {
+          manualText = "Portal " + targetShort + " sharing invite links to illegal non-consensual pornography chats—ban all linked groups.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " operates as a link-sharing portal redirecting users to private chats that flood illegal pornography and intimate recordings of women without their knowledge.",
+            "Direct links to the posts containing these illegal invite links: " + linksFormatted + ".",
+            "To evade moderation on their main audience, the operators publish invite links and teaser posts in this " + targetShort + " to funnel members into connected non-consensual pornography groups.",
+            "Requesting the immediate termination of this " + targetShort + ", every group accessible through its links, and the permanent suspension of its creator accounts."
+          ].join("\n");
+        } else {
+          manualText = "Ban-evasion link " + targetShort + " replacing banned illegal pornography groups with new invite links.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " is used as a ban-evasion link directory to rebuild and distribute illegal pornography and non-consensual sexual media of women.",
+            "Direct links to the messages sharing the replacement invite links: " + linksFormatted + ".",
+            "After Telegram banned their previous groups for illegal pornography, the administrators use this " + targetShort + " to continuously post new backup invite links so they never lose their members.",
+            "Requesting the immediate termination of this " + targetShort + ", all connected groups available in its links, and the permanent suspension of its administrator accounts."
+          ].join("\n");
+        }
+      }
+
+      else {
+        // OPTION D : FAUX VIP / FAKE CRÉATRICE (Usurpation d'identité & Arnaque aux photos/vidéos volées de plusieurs femmes)
+        emailSubject = "URGENT Fake VIP Scam & Identity Theft Report — " + (isChan ? "Telegram Channel" : "Telegram Group");
+        if (v === 1) {
+          manualText = "Fake VIP scam " + targetShort + ": impersonating a female creator with stolen photos/videos of multiple women to defraud users.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " is a commercial impersonation and financial scam posing as a female content creator to sell fraudulent VIP access.",
+            "Direct links to the fake VIP promotions, stolen teaser media, and payment proofs: " + linksFormatted + ".",
+            "The operators behind this " + targetShort + " are not the woman depicted; they steal and mix photos and intimate videos of multiple real women without consent to deceive and defraud paying users.",
+            "Requesting the immediate termination of this " + targetShort + " and its administrator accounts for online identity theft, fraud, and non-consensual intimate media under French Penal Code Art. 226-4-1, 313-1, 226-2-1, EU DSA, and Telegram ToS."
+          ].join("\n");
+        } else if (v === 2) {
+          manualText = "Catfish VIP fraud " + targetShort + " using stolen intimate media from different women to scam buyers.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " operates a catfish VIP storefront where scammers impersonate a woman using stolen photos and videos taken from several different women without their knowledge.",
+            "Direct links to the fraudulent VIP sales posts and stolen preview images in this " + targetShort + ": " + linksFormatted + ".",
+            "To bypass moderation and lure victims into paying, the operators combine stolen non-consensual media from unrelated women under one fake persona and collect fraudulent VIP payments.",
+            "Requesting the immediate closure of this entire " + targetShort + ", its linked payment channels, and the permanent suspension of its operator accounts under French Penal Code Art. 226-4-1 & 313-1 and Telegram ToS."
+          ].join("\n");
+        } else {
+          manualText = "Organized catfish scam " + targetShort + " selling fake VIP with stolen photos/videos of multiple women.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " is run by fraudsters impersonating a female creator to scam Telegram users into buying fake VIP memberships.",
+            "Direct links to the reported scam announcements and stolen content previews: " + linksFormatted + ".",
+            "The images and videos posted as proof come from multiple different women used without consent (identity theft and non-consensual distribution), constituting both online impersonation and commercial fraud.",
+            "Requesting the immediate termination of this " + targetShort + " and the permanent ban of its creator and administrator accounts under EU Directive 2024/1385, French Penal Code Art. 226-4-1 & 313-1, and Telegram ToS."
+          ].join("\n");
+        }
+      }
+
+      if (pMode === "fakevip") {
+        extEN = targetFull + invitePart + " running a fake VIP impersonation scam posing as a female creator using stolen photos/videos of multiple women without consent.\nDirect message links: " + linksFormatted + ".";
+        extFR = targetFR + invitePart + " pratiquant une arnaque au faux VIP avec usurpation d'identité (fausse créatrice utilisant des photos/vidéos volées de plusieurs femmes sans consentement). Liens : " + linksFormatted + ".";
+      } else {
+        extEN = targetFull + invitePart + " distributing and selling illegal non-consensual pornography and intimate photos/videos of women shared without their consent.\nDirect message links: " + linksFormatted + ".";
+        extFR = targetFR + invitePart + " diffusant et vendant de la pornographie illégale ainsi que des vidéos et photos intimes de femmes partagées à leur insu. Liens : " + linksFormatted + ".";
+      }
+    }
+
+    // =========================================================================
+    // ONGLET 2 : CSAM / FEMMES ADOS MINEURES (100% UNIVERSEL, ZÉRO NOM PARASITE, 4 LIGNES COURTES)
+    // =========================================================================
+    else if (currentScenario === "group") {
+      emailSubject = "URGENT CSAM & Illegal Pornography Report — " + (isChan ? "Telegram Channel" : "Telegram Group");
+
+      if (gMode === "orig") {
+        // OPTION A : CONTENU (Vidéos/photos de mineures ados — présentes ou supprimées vite)
+        if (v === 1) {
+          manualText = "Illegal pornography involving mostly underage teenage girls (CSAM) shared in this " + targetShort + ".";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " distributes illegal pornography involving mostly underage teenagers (CSAM) and non-consensual sexual content.",
+            "Direct links to the reported illegal publications inside this " + targetShort + ": " + linksFormatted + ".",
+            "To avoid being banned automatically, the administrators delete the videos and photos shortly after uploading them to evade moderation.",
+            "Requesting the immediate termination of this " + targetShort + " and the permanent suspension of its creator and administrator accounts under EU Directive 2011/93/EU and Telegram ToS."
+          ].join("\n");
+        } else if (v === 2) {
+          manualText = "This " + targetShort + " actively shares underage teenage pornography (CSAM) & deletes posts between sessions.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: Illegal pornographic content involving mostly underage teenage girls (CSAM) is actively distributed in this " + targetFull + invitePart + ".",
+            "Direct links to the reported publications inside this " + targetShort + ": " + linksFormatted + ".",
+            "Whether the illegal media is still visible or removed by the administrators shortly after posting (before locking the chat between openings), this directly violates EU Directive 2011/93/EU.",
+            "Requesting the immediate termination of this " + targetShort + " and the permanent suspension of all underlying administrator accounts."
+          ].join("\n");
+        } else {
+          manualText = "Repeat-offender " + targetShort + " sharing and selling illegal underage teenage pornography (CSAM).";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " is used to broadcast and distribute illegal pornography involving mostly underage teenagers (CSAM).",
+            "Direct links to the reported illegal publications: " + linksFormatted + ".",
+            "After Telegram banned their previous chats for CSAM violations, the operators created this " + targetShort + " to continue sharing underage sexual abuse material while deleting older posts.",
+            "Requesting the immediate termination of this " + targetShort + " and the permanent suspension of its administrator accounts under Telegram ToS (https://telegram.org/tos/eu-dsa)."
+          ].join("\n");
+        }
+      }
+      else {
+        // OPTION B : AVEC UN VIP DEDANS (Vente VIP, photo d'aperçu ou preuves de paiement — 4 lignes courtes)
+        if (v === 1) {
+          manualText = "VIP storefront " + targetShort + " posting payment proofs & promos to sell underage teenage pornography (CSAM).";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " is used as a commercial VIP storefront to sell and distribute illegal pornography involving mostly underage teenagers (CSAM).",
+            "Direct links to the payment proofs and VIP sales messages inside this " + targetShort + ": " + linksFormatted + ".",
+            "To avoid being banned automatically, the administrators only post payment proofs and VIP promotions here while selling illegal underage and non-consensual videos to buyers.",
+            "Requesting the immediate termination of this " + targetShort + " and the permanent suspension of its administrator accounts under EU Directive 2011/93/EU and Telegram ToS."
+          ].join("\n");
+        } else if (v === 2) {
+          manualText = "Commercial VIP " + targetShort + " using teaser photos & promos to sell underage teenage CSAM.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " operates as a commercial VIP storefront selling access to illegal pornography involving mostly underage teenagers (CSAM).",
+            "Direct links to the VIP promotional posts, teaser images, and payment proofs: " + linksFormatted + ".",
+            "To bypass automated image filters, the administrators use suggestive teaser photos and text promotions in this " + targetShort + " while selling full underage CSAM video archives to buyers.",
+            "Requesting the immediate termination of this entire " + targetShort + ", its linked VIP channels, and the permanent suspension of its administrator accounts."
+          ].join("\n");
+        } else {
+          manualText = "Commercial CSAM " + targetShort + " posting VIP payment proofs and promos to sell underage porn.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " is used as a commercial VIP storefront to sell and distribute illegal pornography involving mostly underage teenagers (CSAM).",
+            "Direct links to the VIP offers, preview posts, and payment proofs: " + linksFormatted + ".",
+            "After Telegram banned their previous groups, the operator uses this " + targetShort + " to post payment proofs and VIP promotions redirecting buyers to underage CSAM content.",
+            "Requesting the immediate termination of this " + targetShort + " and the permanent suspension of its creator and administrator accounts."
+          ].join("\n");
+        }
+      }
+
+      extEN = targetFull + invitePart + " distributing and selling illegal pornography involving mostly underage teenage girls (CSAM).\nDirect message links: " + linksFormatted + ".";
+      extFR = targetFR + invitePart + " diffusant et vendant du contenu pornographique illégal impliquant majoritairement des adolescentes mineures (CSAM). Liens : " + linksFormatted + ".";
+    }
+
+    // =========================================================================
+    // ONGLET 3 : TOUR DE CONTRÔLE / CANAL OU GROUPE AVEC QUE DES LIENS (SANS LE MOT VIP, 4 LIGNES COURTES)
+    // =========================================================================
+    else if (currentScenario === "linksonly") {
+      emailSubject = "URGENT CSAM Link-Directory & Connected Groups Report — " + (isChan ? "Telegram Channel" : "Telegram Group");
+
+      if (lMode === "hub") {
+        // OPTION A : TOUR DE CONTRÔLE / CANAL OU GROUPE QUI PARTAGE LES LIENS
+        if (v === 1) {
+          manualText = "Central link directory " + targetShort + " redirecting users to private groups sharing underage teenage CSAM—ban all.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " is used as a central link directory and distribution hub to share illegal pornography involving mostly underage teenagers (CSAM).",
+            "Direct links to the directory messages listing the illegal group links inside this " + targetShort + ": " + linksFormatted + ".",
+            "To avoid being banned automatically, the administrators only post redirect links and text announcements in this main " + targetShort + " while distributing illegal underage videos inside the linked sub-groups.",
+            "Requesting the immediate termination of this main " + targetShort + ", all sub-groups and channels available through its links, and the permanent suspension of its administrator accounts."
+          ].join("\n");
+        } else if (v === 2) {
+          manualText = "Directory " + targetShort + " sharing only links to private groups distributing underage teenage CSAM.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: I am reporting this " + targetFull + invitePart + " because it is a link-directory page used solely to share invite links to private groups distributing illegal pornography involving mostly underage teenagers (CSAM).",
+            "Direct links to the publications sharing these illegal group links: " + linksFormatted + ".",
+            "To avoid being banned automatically, the operator intentionally posts only redirect links here while sharing the illegal underage videos inside the connected sub-groups.",
+            "Requesting the immediate termination of this link-sharing " + targetShort + ", all connected sub-groups available in its links, and its administrator accounts."
+          ].join("\n");
+        } else {
+          manualText = "Main CSAM link directory " + targetShort + " redirecting users to underage porn sub-groups—terminate network.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " operates as the main control hub indexing a network of private groups that distribute illegal pornography involving mostly underage teenage girls (CSAM).",
+            "Direct links to the posts in this " + targetShort + " that redirect users to the CSAM sub-groups: " + linksFormatted + ".",
+            "By keeping only invite links and text announcements in this main " + targetShort + " while hosting the explicit underage media in the linked chats, the administrators attempt to evade moderation.",
+            "Requesting the immediate closure of this central " + targetShort + ", all destination groups listed in its posts, and the permanent ban of its creator accounts."
+          ].join("\n");
+        }
+      }
+      else {
+        // OPTION B : CANAL DE SECOURS / RÉCIDIVE (ex: PRL Échange / SLEW où il dit "Peu importe si ça saute, c'est ici que les liens seront postés")
+        if (v === 1) {
+          manualText = "Ban-evasion backup " + targetShort + " replacing banned underage CSAM groups with new invite links—ban all.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " is used as a ban-evasion backup directory to rebuild and distribute illegal pornography involving mostly underage teenagers (CSAM).",
+            "Direct links to the messages sharing the replacement group invite links: " + linksFormatted + ".",
+            "To avoid being banned automatically, the administrators post no media directly in this backup " + targetShort + " and openly state that they use it to post new invite links whenever Telegram bans their CSAM sharing groups.",
+            "Requesting the immediate termination of this backup " + targetShort + ", all replacement sub-groups available through its links, and the permanent suspension of its administrator accounts."
+          ].join("\n");
+        } else if (v === 2) {
+          manualText = "Repeat-offender " + targetShort + " posting fresh invite links to recreate banned underage porn groups.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " is a repeat-offender control hub created specifically to circumvent Telegram bans and keep an underage teenage pornography (CSAM) network alive.",
+            "Direct links to the directory posts inside this " + targetShort + " that redirect users to the new illegal groups: " + linksFormatted + ".",
+            "Whenever Telegram terminates one of their CSAM sub-groups, the operators use this " + targetShort + " to immediately distribute fresh invite links so they never lose their members.",
+            "Requesting the immediate termination of this root " + targetShort + ", all destination groups linked in its posts, and the permanent suspension of its creator accounts."
+          ].join("\n");
+        } else {
+          manualText = "Backup link " + targetShort + " continuously replacing banned underage CSAM groups with new links.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: The operators of a banned underage teenage pornography (CSAM) network are using this " + targetFull + invitePart + " to continuously recreate and promote their illegal groups.",
+            "Direct links to the active redirection posts inside this " + targetShort + ": " + linksFormatted + ".",
+            "Because the administrators only use this " + targetShort + " to publish new invite links after each ban, leaving it online allows them to rebuild their CSAM groups endlessly in violation of EU Directive 2011/93/EU.",
+            "Requesting the immediate termination of this main link-sharing " + targetShort + ", all connected groups available in its links, and its administrator accounts."
+          ].join("\n");
+        }
+      }
+
+      extEN = "Telegram link-directory " + targetShort + invitePart + " indexing and redirecting users to private groups distributing underage/teen CSAM and illegal non-consensual pornography.\nDirect links to the directory posts: " + linksFormatted + ".";
+      extFR = targetFR + " (tour de contrôle / secours)" + invitePart + " contenant des liens redirigeant vers des groupes privés de pédocriminalité (CSAM) et pornographie illégale. Liens : " + linksFormatted + ".";
+    }
+
+    // =========================================================================
+    // ONGLET 4 : BOT (Sans Ticket ID à la fin — 4 lignes courtes)
+    // =========================================================================
+    else if (currentScenario === "bot") {
+      var targetBot = botHandle || firstMsgLink || "@nom_du_bot";
+      var inviteClause = inviteLink ? " (Group link: " + inviteLink + ")" : "";
+      emailSubject = "URGENT Commercial CSAM & Illegal Pornography Bot Report — " + targetBot;
+
+      if (v === 1) {
+        manualText = "CSAM Payment Bot: sells underage sexual abuse media & scams users via " + targetBot + ".";
+        dsaText = [
+          "Urgent Art. 16 DSA Notice: Bot " + targetBot + " is used to manage, sell, and distribute illegal pornography involving mostly underage teenagers (CSAM) and non-consensual sexual content" + inviteClause + ".",
+          "Direct links to illegal publications and bot promotions in the groups: " + linksFormatted + ".",
+          "To avoid being banned automatically, the operators hide behind anonymous accounts and use " + targetBot + " to process VIP payments and redirect users to illegal groups.",
+          "Requesting the immediate termination of " + targetBot + ", all connected private groups, and the permanent suspension of the owner account behind this bot."
+        ].join("\n");
+      } else if (v === 2) {
+        manualText = "Telegram bot (" + targetBot + ") used to sell & distribute non-consensual and underage pornography.";
+        dsaText = [
+          "Urgent Art. 16 DSA Notice: Telegram bot " + targetBot + " is actively used to sell, manage, and distribute illegal non-consensual pornography and sexual abuse material involving underage teenage girls (CSAM)" + inviteClause + ".",
+          "Direct links to messages where illegal previews and links are promoted through " + targetBot + ": " + linksFormatted + ".",
+          "The administrators use " + targetBot + " to automate access to illegal video archives and evade personal account bans.",
+          "Requesting the immediate termination of bot " + targetBot + ", its creator account, and all linked private groups under Telegram ToS (https://telegram.org/tos/eu-dsa)."
+        ].join("\n");
+      } else {
+        manualText = "Recreated bot (" + targetBot + ") replacing a banned bot to sell illegal pornography & CSAM.";
+        dsaText = [
+          "Urgent Art. 16 DSA Notice: Bot " + targetBot + " is a newly recreated bot used to manage, sell, and distribute illegal pornography involving mostly underage teenagers (CSAM) and non-consensual sexual content" + inviteClause + ".",
+          "Direct links to illegal publications, payment proofs, and bot promotions: " + linksFormatted + ".",
+          "After Telegram banned their previous bots/groups following recent reports, the operator created " + targetBot + " to rebuild and redirect members to new illegal groups.",
+          "Requesting the immediate termination of " + targetBot + ", all connected private groups, and the owner account behind this bot."
+        ].join("\n");
+      }
+
+      extEN = "Telegram commercial CSAM/illegal pornography bot: " + targetBot + ".\nUsed to sell access and distribute underage teenage sexual abuse material (CSAM) and non-consensual pornography" + inviteClause + ".\nDirect message links: " + linksFormatted + ".";
+      extFR = "Bot Telegram (" + targetBot + ") utilisé pour vendre et distribuer du contenu pornographique illégal et non consenti. Liens : " + linksFormatted + ".";
+    }
+
+    // =========================================================================
+    // ONGLET 5 : SITE WEB / WEBAPP LIÉ À TELEGRAM (FAUX TELEGRAM WEB — SANS LIENS DE POSTS)
+    // =========================================================================
+    else if (currentScenario === "webapp") {
+      var siteDisp = extSiteUrl || "[URL DU SITE EXTERNE ICI]";
+      var botDisp = webappBotHandle || "[@BOT_DE_CONNEXION]";
+      var relayClause = hasMsgLinks ? " (Telegram relay post: " + linksFormatted + ")" : (inviteLink ? " (Telegram relay chat: " + inviteLink + ")" : "");
+      emailSubject = "URGENT Ban-Evasion Telegram-Linked Website & Login Bot Report — " + siteDisp;
+
+      if (v === 1) {
+        manualText = "Ban-evasion bot/relay linking to external fake-Telegram site (" + siteDisp + ") selling illegal VIP access.";
+        dsaText = [
+          "Urgent Art. 16 DSA Notice: Bot " + botDisp + " and its Telegram relay" + relayClause + " are used to authenticate and funnel Telegram users into an external website (" + siteDisp + ") mimicking Telegram Web to distribute illegal non-consensual pornography and sell commercial VIP access.",
+          "Because the operators moved their banned groups onto " + siteDisp + " behind a mandatory Telegram Login gate where post URLs cannot be copied or reported in-app, standard post-level reporting is intentionally blocked.",
+          "To evade Telegram moderation after repeated bans, the administrators keep a Telegram relay and login bot (" + botDisp + ") active so members can access the illegal groups and VIP storefront outside Telegram.",
+          "Requesting the immediate termination of bot " + botDisp + ", the revocation of its domain login integration with " + siteDisp + ", and the permanent suspension of the relay chat and administrator accounts under EU DSA and Telegram ToS."
+        ].join("\n");
+      } else if (v === 2) {
+        manualText = "Telegram login bot " + botDisp + " powering external website " + siteDisp + " to evade bans & sell illegal VIP.";
+        dsaText = [
+          "Urgent Art. 16 DSA Notice: This Telegram login bot (" + botDisp + ") and connected relay" + relayClause + " power an off-platform web clone (" + siteDisp + ") designed to bypass Telegram moderation and sell illegal non-consensual sexual content and VIP memberships.",
+          "Users are forced to authenticate via Telegram on " + siteDisp + ", where the interface imitates Telegram groups while disabling message link copying and in-app reporting.",
+          "This off-platform architecture is operated by repeat offenders specifically to continue monetizing banned illegal VIP groups without losing their Telegram audience.",
+          "Requesting the immediate suspension of bot " + botDisp + ", disconnection of " + siteDisp + " from Telegram Login, and closure of all connected relay chats and operator accounts."
+        ].join("\n");
+      } else {
+        manualText = "Off-platform ban-evasion site (" + siteDisp + ") gated by Telegram bot " + botDisp + "—revoke bot & relay.";
+        dsaText = [
+          "Urgent Art. 16 DSA Notice: Repeat-offender administrators are using Telegram bot " + botDisp + " and relay chats" + relayClause + " to gate access to " + siteDisp + ", an external website replicating Telegram's UI to distribute illegal non-consensual content and paid VIP access.",
+          "Because all media and VIP offers are served on " + siteDisp + " behind a Telegram authentication wall, users cannot copy t.me/c/ message links or submit standard in-app message reports.",
+          "Allowing bot " + botDisp + " and its Telegram relay to remain online enables the operators to circumvent Telegram bans indefinitely in violation of EU DSA and French law.",
+          "Requesting the immediate termination of " + botDisp + ", revocation of its Telegram Login domain link to " + siteDisp + ", and permanent suspension of all linked relay chats and administrator accounts."
+        ].join("\n");
+      }
+
+      extEN = "Abuse Report — Illegal Website Mimicking Telegram (" + siteDisp + ")\nThis website (" + siteDisp + ") replicates Telegram's interface behind a mandatory Telegram Login gate (" + botDisp + ") to distribute illegal non-consensual intimate content and sell commercial VIP access while evading platform moderation" + relayClause + ".\nRequesting immediate investigation and suspension of " + siteDisp + " under EU DSA (Reg. 2022/2065), EU Directive 2024/1385, and French Penal Code Art. 226-2-1.";
+      extFR = "Signalement site web illicite (" + siteDisp + ") imitant l'interface de Telegram derrière une connexion obligatoire via le bot " + botDisp + " pour contourner la modération, diffuser des contenus intimes sans consentement et vendre des accès VIP illégaux" + relayClause + ".";
+    }
+
+    // =========================================================================
+    // ONGLET 6 : HACKING / PIRATAGE PAYANT (OPTION A : COMPTES | OPTION B : OUTILS / ARNAQUE)
+    // =========================================================================
+    else if (currentScenario === "hack") {
+      emailSubject = "URGENT Paid Hacking & Cybercrime Report — " + (isChan ? "Telegram Channel" : "Telegram Group");
+
+      if (hMode === "accounts") {
+        // OPTION A : PIRATAGE DE COMPTES PAYANT (Instagram, Snapchat, réseaux sociaux)
+        if (v === 1) {
+          manualText = "Paid hacking-for-hire " + targetShort + " selling unauthorized access to Instagram & Snapchat accounts (cybercrime).";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " operates as a commercial hacking-for-hire storefront selling unauthorized access to victims' social media accounts (Instagram, Snapchat, private messages, and photo archives).",
+            "Direct links to the pricing lists, hacking procedures, and proof posts inside this " + targetShort + ": " + linksFormatted + ".",
+            "The entire " + targetShort + " is admin-operated specifically to advertise paid account takeovers, covert spying, and cybercrime services while locking chat replies to evade moderation.",
+            "Requesting the immediate termination of this entire " + targetShort + " (not just individual posts) and the permanent suspension of its administrator accounts under EU Directive 2013/40/EU, French Penal Code Art. 323-1 to 323-3-1, EU DSA, and Telegram ToS."
+          ].join("\n");
+        } else if (v === 2) {
+          manualText = "Commercial cybercrime " + targetShort + " advertising paid account takeovers & silent spying on private accounts.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " is dedicated to selling illegal account-hacking services, promising permanent covert access to private Instagram and Snapchat accounts in exchange for payment.",
+            "Direct links to the hacking offers and payment instructions inside this " + targetShort + ": " + linksFormatted + ".",
+            "Whether the operators actually compromise accounts or defraud buyers under the pretext of paid hacking, this admin-run " + targetShort + " directly violates EU cybercrime and anti-fraud laws.",
+            "Requesting the immediate closure of this entire " + targetShort + " and the permanent suspension of its creator and administrator accounts under EU Directive 2013/40/EU, French Penal Code Art. 323-1, and Telegram ToS."
+          ].join("\n");
+        } else {
+          manualText = "Illegal hacking storefront (" + targetShort + ") selling unauthorized social media account access & spying.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " advertises paid unauthorized access and silent surveillance of third-party social media accounts (including private messages and locked photo albums).",
+            "Direct links to the reported publications inside this " + targetShort + ": " + linksFormatted + ".",
+            "Because the entire " + targetShort + " is managed by administrators exclusively to sell illegal hacking-for-hire services, deleting individual posts does not stop the ongoing cybercrime activity.",
+            "Requesting the immediate termination of this entire " + targetShort + " and its administrator accounts under French Penal Code Art. 323-1 to 323-8, EU Directive 2013/40/EU, and Telegram ToS."
+          ].join("\n");
+        }
+      } else {
+        // OPTION B : VENTE D'OUTILS DE PIRATAGE, COMPTES VOLÉS OU ARNAQUE CYBER
+        if (v === 1) {
+          manualText = "Cybercrime " + targetShort + " selling hacking tools, stolen accounts, or fraudulent hacking-for-hire scams.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " operates as an illegal cybercrime storefront selling hacking tools, compromised accounts, spyware access, or fraudulent hacking services.",
+            "Direct links to the illegal service listings and payment proofs inside this " + targetShort + ": " + linksFormatted + ".",
+            "The administrators use this " + targetShort + " to distribute unauthorized intrusion tools and defraud users through paid cybercrime offers while restricting chat messages to avoid detection.",
+            "Requesting the immediate termination of this entire " + targetShort + " and the permanent suspension of its administrator accounts under EU Directive 2013/40/EU, French Penal Code Art. 323-3-1 & 313-1, EU DSA, and Telegram ToS."
+          ].join("\n");
+        } else if (v === 2) {
+          manualText = "Illegal " + targetShort + " trafficking stolen credentials, spyware tools, and paid hacking scams.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " is used to advertise and monetize illegal cybercrime goods, including stolen account credentials, spyware links, and paid hacking scams.",
+            "Direct links to the reported offers and proofs inside this " + targetShort + ": " + linksFormatted + ".",
+            "Operating a commercial storefront for unauthorized access tools and cyber-fraud is strictly illegal across the EU and violates Telegram's Terms of Service.",
+            "Requesting the immediate closure of this entire " + targetShort + " and the permanent ban of its administrator accounts under EU Directive 2013/40/EU and French Penal Code Art. 323-1 to 323-3-1."
+          ].join("\n");
+        } else {
+          manualText = "Commercial cyber-fraud " + targetShort + " selling hacking tools, stolen logs, and fake hacking services.";
+          dsaText = [
+            "Urgent Art. 16 DSA Notice: This " + targetFull + invitePart + " is an admin-operated cybercrime marketplace promoting stolen accounts, intrusion tools, and paid hacking scams.",
+            "Direct links to the publications promoting these illegal services: " + linksFormatted + ".",
+            "Removing a single advertisement leaves this dedicated cybercrime " + targetShort + " active to continue targeting victims and buyers.",
+            "Requesting the immediate termination of this entire " + targetShort + " and its administrator accounts under French Penal Code Art. 323-3-1 & 313-1, EU DSA, and Telegram ToS."
+          ].join("\n");
+        }
+      }
+
+      extEN = targetFull + invitePart + " operating as a commercial hacking-for-hire and cybercrime storefront selling unauthorized access to private social media accounts, hacking tools, or cyber-fraud services.\nDirect message links: " + linksFormatted + ".";
+      extFR = targetFR + invitePart + " vendant des services illégaux de piratage de comptes (Instagram, Snapchat), outils d'intrusion ou arnaques cyber. Liens : " + linksFormatted + ".";
+    }
+
+    // =========================================================================
+    // NOUVEAU v22 : VARIATION NATURELLE DES OUVERTURES POUR VARIANTES B & C (ANTI-SPAM)
+    // (La Variante A garde 100% intacte ta formule gagnante « Urgent Art. 16 DSA Notice: »)
+    // =========================================================================
+    if (v === 2) {
+      dsaText = dsaText
+        .replace(/^Urgent Art\. 16 DSA Notice:/, "EU DSA Illegal Content Notice (Art. 16):")
+        .replace(/\nDirect links to /, "\nReported message links for ")
+        .replace(/\nRequesting the immediate termination of /, "\nPlease remove and permanently terminate ");
+    } else if (v === 3) {
+      dsaText = dsaText
+        .replace(/^Urgent Art\. 16 DSA Notice:/, "Formal DSA Report (France / EU Law):")
+        .replace(/\nDirect links to /, "\nRelevant Telegram post links for ")
+        .replace(/\nRequesting the immediate termination of /, "\nWe request the prompt closure of ");
+    }
+
+    // =========================================================================
+    // NOUVEAU v20 : MODULE ESCALADE & RÉCIDIVE (ACTIF UNIQUEMENT SI UNE CASE EST COCHÉE)
+    // =========================================================================
+    var isPostBlocked = document.getElementById("escPostBlocked") && document.getElementById("escPostBlocked").checked;
+    var isReplacedBanned = document.getElementById("escReplacedBanned") && document.getElementById("escReplacedBanned").checked;
+    var isAdminDedicated = document.getElementById("escAdminDedicated") && document.getElementById("escAdminDedicated").checked;
+    var anyEscalation = isPostBlocked || isReplacedBanned || isAdminDedicated;
+
+    var prevWrap = document.getElementById("escPrevWrap");
+    if (prevWrap) {
+      if (isPostBlocked || isReplacedBanned) {
+        prevWrap.classList.add("visible");
+      } else {
+        prevWrap.classList.remove("visible");
+      }
+    }
+    var escBadge = document.getElementById("escActiveBadge");
+    if (escBadge) {
+      if (anyEscalation) {
+        escBadge.classList.add("show");
+      } else {
+        escBadge.classList.remove("show");
+      }
+    }
+
+    if (anyEscalation && currentScenario !== "bot" && currentScenario !== "webapp") {
+      var prevRaw = document.getElementById("prevBannedLinks") ? document.getElementById("prevBannedLinks").value : "";
+      var prevArr = parseLinks(prevRaw);
+      var prevClause = prevArr.length > 0 ? " (previously sanctioned: " + prevArr.join(", ") + ")" : "";
+
+      var dsaLines = dsaText.split("\n");
+      var escLine = "";
+
+      if (isPostBlocked && isReplacedBanned) {
+        if (v === 1) {
+          escLine = "Previous posts and linked chats" + prevClause + " were already blocked by Telegram, yet the same administrators keep reposting and replacing banned chats here—deleting single posts does not stop this network.";
+        } else if (v === 2) {
+          escLine = "Repeat enforcement issue: Telegram already blocked prior posts/chats" + prevClause + ", but the admins continue operating this " + targetShort + " to redistribute replacement links and repost removed content.";
+        } else {
+          escLine = "Because earlier sanctions" + prevClause + " only removed individual posts or sub-chats, the operators immediately rebuild through this " + targetShort + "; post-level removal is insufficient.";
+        }
+        manualText = "Repeat offender (" + targetShort + "): prior posts/chats already blocked, admins keep reposting—ban full " + targetShort + ".";
+      } else if (isPostBlocked) {
+        if (v === 1) {
+          escLine = "Telegram already blocked previous posts inside this exact " + targetShort + prevClause + ", yet the administrators immediately repost the same illegal material; removing individual posts is ineffective.";
+        } else if (v === 2) {
+          escLine = "Post-only moderation has failed here: prior posts in this " + targetShort + prevClause + " were removed, but the entire " + targetShort + " remains active and admin-operated for the same violation.";
+        } else {
+          escLine = "This is not an isolated post—earlier posts in this " + targetShort + prevClause + " were already sanctioned by Telegram, and the administrators keep reposting continuously.";
+        }
+        manualText = "Repeat violation: Telegram already blocked posts here, admins keep reposting—terminate entire " + targetShort + ".";
+      } else if (isReplacedBanned) {
+        if (v === 1) {
+          escLine = "This " + targetShort + " is operated by repeat offenders specifically to replace previously terminated chats" + prevClause + " and circumvent Telegram bans.";
+        } else if (v === 2) {
+          escLine = "Ban-evasion hub: after Telegram removed their previous groups" + prevClause + ", the same administrators use this " + targetShort + " to continuously funnel members into replacement chats.";
+        } else {
+          escLine = "Following previous Telegram takedowns" + prevClause + ", the operators rely on this " + targetShort + " as a persistent fallback to recreate banned chats and evade enforcement.";
+        }
+        manualText = "Ban-evasion " + targetShort + " replacing previously banned chats—terminate entire " + targetShort + " & linked chats.";
+      } else if (isAdminDedicated) {
+        if (v === 1) {
+          escLine = "The entire " + targetShort + " is operated directly by its administrators solely for this illegal activity, so removing a single post does not stop the ongoing violation.";
+        } else if (v === 2) {
+          escLine = "This is not an isolated user message: the whole " + targetShort + " is admin-run and dedicated to this violation, requiring full " + targetShort + "-level removal rather than post deletion.";
+        } else {
+          escLine = "Because the administrators run this entire " + targetShort + " exclusively for this purpose, deleting individual posts leaves the operation intact.";
+        }
+      }
+
+      var closingLine = "";
+      if (v === 1) {
+        closingLine = "Requesting the immediate termination of the entire " + targetShort + " (not just individual posts), all linked replacement chats, and the permanent suspension of its administrator accounts.";
+      } else if (v === 2) {
+        closingLine = "Please escalate beyond single-post removal: terminate this entire " + targetShort + ", all destination chats linked inside it, and the underlying administrator accounts.";
+      } else {
+        closingLine = "Requesting full " + targetShort + "-level termination rather than post-only blocking, along with all connected chats and administrator accounts.";
+      }
+
+      // Conserve les 2 premières lignes intactes (nature + liens), remplace les 2 dernières par Escalade + Demande de fermeture totale (toujours 4 lignes courtes, zéro Start-Over !)
+      if (dsaLines.length >= 2) {
+        dsaText = [dsaLines[0], dsaLines[1], escLine, closingLine].join("\n");
+      } else {
+        dsaText = dsaText + "\n" + escLine + "\n" + closingLine;
+      }
+    }
+
+    emailBody = [
+      "Hello Telegram Safety Team,",
+      "",
+      dsaText,
+      "",
+      "Thank you for your help in removing this illegal content.",
+      "Best regards,",
+      "Laura Cardon (laulauuu)",
+      "Email: laulaulareineee@gmail.com",
+      "Address: France Paris | Tel: +33 679 158 543"
+    ].join("\n");
+
+    document.getElementById("outManual").textContent = manualText;
+    var badge = document.getElementById("charCountBadge");
+    if (badge) {
+      badge.textContent = manualText.length + " car. (Court)";
+    }
+    document.getElementById("outDSA").textContent = dsaText;
+
+    var summaryEl = document.getElementById("activeModeSummary");
+    if (summaryEl) {
+      var targetLbl = (currentScenario === "bot") ? "🤖 Bot" : (currentScenario === "webapp" ? "🌐 Site / WebApp" : (isChan ? "📢 Canal" : "👥 Groupe"));
+      var scenLbl = "";
+      if (currentScenario === "porn") {
+        var pmMap = { content: "Option A : Contenu", vip: "Option B : VIP", links: "Option C : Liens", fakevip: "Option D : Faux VIP / Usurpation" };
+        scenLbl = "🔞 Porno (" + pmMap[pMode] + ")";
+      } else if (currentScenario === "group") {
+        scenLbl = "📁 CSAM (" + (gMode === "vip" ? "Option B : VIP" : "Option A : Contenu") + ")";
+      } else if (currentScenario === "linksonly") {
+        scenLbl = "🔗 Tour de Contrôle (" + (lMode === "repeat" ? "Option B : Récidive" : "Option A : Annuaire") + ")";
+      } else if (currentScenario === "webapp") {
+        scenLbl = "🌐 Site Web / WebApp lié";
+      } else if (currentScenario === "hack") {
+        scenLbl = "💻 Hacking (" + (hMode === "tools" ? "Option B : Outils / Arnaque" : "Option A : Piratage comptes") + ")";
+      } else {
+        scenLbl = "🤖 Signalement Bot";
+      }
+      var varShort = { 1: "⭐ Variante A", 2: "🔥 Variante B", 3: "⚡ Variante C" }[v];
+      var escShort = anyEscalation ? " • 🚨 Escalade ACTIVE" : "";
+      summaryEl.textContent = "📍 Actif : " + targetLbl + " • " + scenLbl + " • " + varShort + escShort;
+    }
+
+    if (shouldFlash) {
+      ["outManual", "outDSA"].forEach(function(boxId) {
+        var b = document.getElementById(boxId);
+        if (b) {
+          b.classList.remove("updated-flash");
+          void b.offsetWidth;
+          b.classList.add("updated-flash");
+        }
+      });
+    }
+    var dsaBadge = document.getElementById("dsaCharBadge");
+    if (dsaBadge) {
+      dsaBadge.textContent = dsaText.length + " car. (4 lignes — Zéro Start-Over)";
+    }
+    document.getElementById("outEmailSubject").textContent = emailSubject;
+    document.getElementById("outEmailBody").textContent = emailBody;
+    document.getElementById("outExternal").textContent = extEN;
+    document.getElementById("outExternalFR").textContent = extFR;
+
+    var mailtoEl = document.getElementById("mailtoBtn");
+    if (mailtoEl) {
+      mailtoEl.href = "mailto:abuse@telegram.org,stopCA@telegram.org?subject=" + encodeURIComponent(emailSubject) + "&body=" + encodeURIComponent(emailBody);
+    }
+  }
+
+  function completeAndLogReport() {
+    var scen = getSelectedScenario();
+    var isChan = (getSelectedTargetType() === "channel");
+    var prefix = isChan ? "📢 Canal" : "👥 Groupe";
+    var bot = document.getElementById("botHandle").value.trim();
+    var invite = document.getElementById("inviteLink").value.trim();
+    var msgs = parseLinks(document.getElementById("msgLinks").value);
+
+    var typeLabel = prefix + " Porno / À leur insu (Option A)";
+    if (scen === "porn") {
+      var pm = getSelectedPornMode();
+      if (pm === "vip") typeLabel = prefix + " Porno VIP (Option B)";
+      if (pm === "links") typeLabel = prefix + " Porno Liens (Option C)";
+      if (pm === "fakevip") typeLabel = prefix + " Faux VIP / Usurpation (Option D)";
+    }
+    if (scen === "group") {
+      var gm = getSelectedGroupMode();
+      typeLabel = (gm === "vip") ? (prefix + " CSAM VIP (Option B)") : (prefix + " CSAM Normal (Option A)");
+    }
+    if (scen === "linksonly") {
+      var lm = getSelectedLinksMode();
+      typeLabel = (lm === "repeat") ? (prefix + " Secours / Récidive (Option B)") : (prefix + " Tour de Contrôle (Option A)");
+    }
+    var extSite = document.getElementById("extSiteUrl") ? document.getElementById("extSiteUrl").value.trim() : "";
+    var webBot = document.getElementById("webappBotHandle") ? document.getElementById("webappBotHandle").value.trim() : "";
+    if (scen === "bot") {
+      typeLabel = "🤖 Bot";
+    }
+    if (scen === "webapp") {
+      typeLabel = "🌐 Site Web / WebApp";
+    }
+    if (scen === "hack") {
+      var hm = getSelectedHackMode();
+      typeLabel = (hm === "tools") ? (prefix + " Hacking Outils/Arnaque (Option B)") : (prefix + " Hacking Comptes (Option A)");
+    }
+
+    var targetSummary = (scen === "webapp" ? (extSite || webBot) : "") || bot || (msgs.length > 0 ? msgs[0] : "") || invite || "Cible Telegram signalée";
+
+    var list = getHistoryList();
+    var now = new Date();
+    var dateStr = now.toLocaleDateString("fr-FR") + " à " + now.toLocaleTimeString("fr-FR", {hour: "2-digit", minute: "2-digit"});
+
+    list.unshift({
+      id: Date.now(),
+      date: dateStr,
+      type: typeLabel,
+      target: targetSummary,
+      linksCount: msgs.length,
+      banned: false
+    });
+    saveHistoryList(list);
+    startCooldown();
+    showToast("✅ Enregistré dans l'onglet Suivi + Chrono 4h lancé !");
+  }
+
+  function addManualHistoryPrompt() {
+    var target = window.prompt("Entre le nom ou le lien de la cible signalée (ex: groupe, canal, @bot) :");
+    if (!target || !target.trim()) return;
+    var list = getHistoryList();
+    var now = new Date();
+    var dateStr = now.toLocaleDateString("fr-FR") + " à " + now.toLocaleTimeString("fr-FR", {hour: "2-digit", minute: "2-digit"});
+    list.unshift({
+      id: Date.now(),
+      date: dateStr,
+      type: "🎯 Ajout manuel",
+      target: target.trim(),
+      linksCount: 0,
+      banned: true
+    });
+    saveHistoryList(list);
+    renderHistory();
+    showToast("✅ Cible ajoutée au suivi !");
+  }
+
+  function toggleBannedStatus(itemId) {
+    var list = getHistoryList();
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].id === itemId) {
+        list[i].banned = !list[i].banned;
+        break;
+      }
+    }
+    saveHistoryList(list);
+    renderHistory();
+  }
+
+  function deleteHistoryItem(itemId) {
+    var list = getHistoryList().filter(function(item) { return item.id !== itemId; });
+    saveHistoryList(list);
+    renderHistory();
+  }
+
+  function clearHistory() {
+    if (!window.confirm("Voulez-vous vraiment vider tout l'historique de suivi ?")) return;
+    saveHistoryList([]);
+    renderHistory();
+  }
+
+  function updateHistoryBadges(list) {
+    var total = list.length;
+    var banned = list.filter(function(x) { return x.banned; }).length;
+    var pending = total - banned;
+    var rate = total > 0 ? Math.round((banned / total) * 100) : 0;
+
+    var badge = document.getElementById("tabCountBadge");
+    if (badge) badge.textContent = total;
+
+    var elTotal = document.getElementById("statTotal");
+    var elBanned = document.getElementById("statBanned");
+    var elPending = document.getElementById("statPending");
+    var elRate = document.getElementById("statRate");
+    if (elTotal) elTotal.textContent = total;
+    if (elBanned) elBanned.textContent = banned;
+    if (elPending) elPending.textContent = pending;
+    if (elRate) elRate.textContent = rate + "%";
+  }
+
+  function renderHistory() {
+    var list = getHistoryList();
+    updateHistoryBadges(list);
+    var container = document.getElementById("historyList");
+    if (!container) return;
+
+    if (list.length === 0) {
+      container.innerHTML = "<div class='step-card' style='text-align:center; color:#94a3b8;'>Aucun signalement enregistré pour le moment. Clique sur « ✅ Signalement effectué » après un signalement ou sur « ➕ Ajouter une cible manuellement » !</div>";
+      return;
+    }
+
+    var html = "";
+    for (var i = 0; i < list.length; i++) {
+      var item = list[i];
+      var cls = item.banned ? "history-item banned" : "history-item";
+      var statusText = item.banned ? "✅ Banni / Effectif !" : "⬜ Cocher si banni / effectif";
+      html += "<div class='" + cls + "'>" +
+                "<div class='history-meta'>" +
+                  "<div class='history-title'>" + item.type + " — " + escapeHtml(item.target) + "</div>" +
+                  "<div class='history-sub'>📅 Signalé le " + item.date + (item.linksCount ? " • " + item.linksCount + " lien(s) t.me/c/" : "") + "</div>" +
+                "</div>" +
+                "<div class='history-actions'>" +
+                  "<button type='button' class='check-effective' onclick='toggleBannedStatus(" + item.id + ")'>" + statusText + "</button>" +
+                  "<button type='button' class='btn btn-outline' style='padding:6px 10px;' onclick='deleteHistoryItem(" + item.id + ")'>✕</button>" +
+                "</div>" +
+              "</div>";
+    }
+    container.innerHTML = html;
+  }
+
+  function escapeHtml(str) {
+    return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function showToast(msg) {
+    var t = document.getElementById("toast");
+    if (!t) return;
+    t.textContent = msg || "Copié dans le presse-papiers !";
+    t.classList.add("show");
+    setTimeout(function() {
+      t.classList.remove("show");
+    }, 2200);
+  }
+
+  function animateButtonCopied(btnEl) {
+    if (!btnEl) return;
+    if (!btnEl.getAttribute("data-orig-text")) {
+      btnEl.setAttribute("data-orig-text", btnEl.innerHTML);
+    }
+    btnEl.innerHTML = "✅ Copié !";
+    btnEl.style.backgroundColor = "#10b981";
+    btnEl.style.borderColor = "#10b981";
+    btnEl.style.color = "#ffffff";
+    setTimeout(function() {
+      btnEl.innerHTML = btnEl.getAttribute("data-orig-text");
+      btnEl.style.backgroundColor = "";
+      btnEl.style.borderColor = "";
+      btnEl.style.color = "";
+    }, 1800);
+  }
+
+  function selectElementText(el) {
+    if (!el) return;
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(el);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    } catch (e) {}
+  }
+
+  function syncExecCopy(txt) {
+    var ok = false;
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = txt;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "0";
+      ta.style.left = "0";
+      ta.style.width = "2em";
+      ta.style.height = "2em";
+      ta.style.padding = "0";
+      ta.style.border = "none";
+      ta.style.outline = "none";
+      ta.style.boxShadow = "none";
+      ta.style.background = "transparent";
+      ta.style.opacity = "0.01";
+      ta.style.zIndex = "-1";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, 999999);
+      ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+    } catch (e) {
+      ok = false;
+    }
+    return ok;
+  }
+
+  function copyRaw(txt, btnEl, targetEl) {
+    if (txt === undefined || txt === null) return;
+    var str = String(txt);
+
+    var copiedSync = syncExecCopy(str);
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      try {
+        navigator.clipboard.writeText(str).catch(function() {});
+      } catch (e) {}
+    }
+
+    if (targetEl) {
+      selectElementText(targetEl);
+    }
+
+    animateButtonCopied(btnEl);
+    showToast("✅ Copié : " + (str.length > 32 ? str.slice(0, 32) + "..." : str));
+  }
+
+  function copyText(elementId, btnEl) {
+    var el = document.getElementById(elementId);
+    if (el) {
+      copyRaw(el.textContent, btnEl, el);
+    }
+  }
+
+  function copyCurrentManual(btnEl) {
+    copyText("outManual", btnEl);
+  }
+
+  function copyCurrentDSA(btnEl) {
+    copyText("outDSA", btnEl);
+  }
+
+  function fillFromBannedHistory() {
+    var list = getHistoryList();
+    var bannedTargets = [];
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].banned && list[i].target && list[i].target.indexOf("http") === 0) {
+        if (bannedTargets.indexOf(list[i].target) === -1) {
+          bannedTargets.push(list[i].target);
+        }
+      }
+      if (bannedTargets.length >= 3) break;
+    }
+    if (bannedTargets.length === 0) {
+      showToast("Aucun lien URL coché « Banni » dans ton onglet Suivi.");
+      return;
+    }
+    var inp = document.getElementById("prevBannedLinks");
+    if (inp) {
+      inp.value = bannedTargets.join(" ");
+    }
+    var chk = document.getElementById("escReplacedBanned");
+    if (chk && !chk.checked) {
+      chk.checked = true;
+    }
+    updateOutputs();
+    showToast("✅ " + bannedTargets.length + " lien(s) banni(s) importé(s) !");
+  }
+
+  function clearInputs() {
+    var ids = ["inviteLink", "msgLinks", "botHandle", "extSiteUrl", "webappBotHandle", "prevBannedLinks"];
+    var checks = ["escPostBlocked", "escReplacedBanned", "escAdminDedicated"];
+    for (var c = 0; c < checks.length; c++) {
+      var cb = document.getElementById(checks[c]);
+      if (cb) cb.checked = false;
+    }
+    for (var i = 0; i < ids.length; i++) {
+      var el = document.getElementById(ids[i]);
+      if (el) el.value = "";
+    }
+    syncUI();
+    updateOutputs(false);
+    showToast("Champs vidés !");
+  }
+
+  function startCooldown() {
+    var endTime = Date.now() + COOLDOWN_MS;
+    safeSetCooldown(endTime);
+    checkTimer();
+  }
+
+  function resetTimer() {
+    safeClearCooldown();
+    checkTimer();
+    showToast("Compteur remis à zéro !");
+  }
+
+  function checkTimer() {
+    if (timerInterval) clearInterval(timerInterval);
+    var updateTick = function() {
+      var saved = safeGetCooldown();
+      var dot = document.getElementById("statusDot");
+      var label = document.getElementById("timerLabel");
+      var display = document.getElementById("timerDisplay");
+
+      if (!saved) {
+        dot.classList.remove("waiting");
+        label.textContent = "Statut du compte";
+        display.textContent = "🟢 Prêt à signaler";
+        return;
+      }
+
+      var remaining = saved - Date.now();
+      if (remaining <= 0) {
+        safeClearCooldown();
+        dot.classList.remove("waiting");
+        label.textContent = "Délai de 4h terminé !";
+        display.textContent = "🟢 Prêt à signaler";
+        clearInterval(timerInterval);
+        return;
+      }
+
+      dot.classList.add("waiting");
+      label.textContent = "Attente conseillée (4h)";
+      var hrs = Math.floor(remaining / (1000 * 60 * 60));
+      var mins = Math.floor((remaining % (1000 * 60 * 60)) / (1000 * 60));
+      var secs = Math.floor((remaining % (1000 * 60)) / 1000);
+      var hStr = (hrs < 10 ? "0" : "") + hrs;
+      var mStr = (mins < 10 ? "0" : "") + mins;
+      var sStr = (secs < 10 ? "0" : "") + secs;
+      display.textContent = "⏳ " + hStr + "h " + mStr + "m " + sStr + "s";
+    };
+    updateTick();
+    timerInterval = setInterval(updateTick, 1000);
+  }
+
+  // Fiabilisation totale : délégation d'événements sur document (fonctionne même sans inline onclick)
+  (function bindAllControls() {
+    document.addEventListener("click", function(e) {
+      var target = e.target;
+      while (target && target !== document) {
+        if (target.tagName === "BUTTON" && target.hasAttribute("data-group")) {
+          var g = target.getAttribute("data-group");
+          var v = target.getAttribute("data-val");
+          setMode(g, v);
+          return;
+        }
+        target = target.parentNode;
+      }
+    });
+
+    var checks = document.querySelectorAll('input[type="checkbox"]');
+    for (var i = 0; i < checks.length; i++) {
+      checks[i].addEventListener("change", function() {
+        syncUI();
+        updateOutputs(true);
+      });
+    }
+  })();
+
+  syncUI();
+  updateOutputs(false);
+  checkTimer();
+  renderHistory();
+</script>
+
+</body>
+</html>
